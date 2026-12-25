@@ -34,10 +34,20 @@
   header.top .mark{width:30px;height:30px;flex-shrink:0;filter:drop-shadow(0 2px 5px rgba(59,99,235,.25));}
   header.top .brand b{font-size:1.1rem;}
   header.top .chip{font-family:var(--mono);font-size:.58rem;font-weight:700;letter-spacing:.1em;color:var(--accent);background:var(--accent-sub);border-radius:5px;padding:.12rem .4rem;text-transform:uppercase;}
-  .search{flex:1;max-width:500px;display:flex;align-items:center;gap:.5rem;background:var(--muted);border:1px solid var(--border);border-radius:10px;padding:.42rem .75rem;color:var(--faint);font-size:.84rem;transition:.15s;}
-  .search:hover{border-color:var(--accent);}
+  .search{flex:1;max-width:500px;display:flex;align-items:center;gap:.5rem;background:var(--muted);border:1px solid var(--border);border-radius:10px;padding:.42rem .75rem;transition:.15s;}
+  .search:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 16%,transparent);}
   .search svg{width:15px;height:15px;flex-shrink:0;stroke:var(--faint);fill:none;}
-  .search kbd{margin-left:auto;font-family:var(--mono);font-size:.68rem;background:var(--bg);border:1px solid var(--border);border-radius:5px;padding:.05rem .35rem;color:var(--dim);}
+  .search input{flex:1;min-width:0;background:transparent;border:none;outline:none;color:var(--text);font-family:var(--sans);font-size:.84rem;}
+  .search input::placeholder{color:var(--faint);}
+  .search kbd{font-family:var(--mono);font-size:.68rem;background:var(--bg);border:1px solid var(--border);border-radius:5px;padding:.05rem .35rem;color:var(--dim);}
+  .search-results{position:fixed;top:calc(var(--hd) + 6px);left:50%;transform:translateX(-50%);width:min(560px,92vw);background:var(--bg);border:1px solid var(--border);border-radius:12px;box-shadow:0 18px 50px rgba(0,0,0,.45);max-height:66vh;overflow-y:auto;padding:.4rem;display:none;z-index:60;}
+  .search-results.show{display:block;}
+  .search-results a{display:flex;flex-direction:column;gap:.05rem;padding:.5rem .7rem;border-radius:8px;color:var(--text);}
+  .search-results a:hover,.search-results a.sel{background:var(--muted);text-decoration:none;}
+  .search-results .r-t{font-size:.88rem;color:var(--head);font-weight:600;}
+  .search-results .r-s{font-size:.72rem;color:var(--faint);}
+  .search-results .r-empty{padding:1.1rem;color:var(--faint);font-size:.85rem;text-align:center;}
+  .search-results mark{background:color-mix(in srgb,var(--accent) 32%,transparent);color:inherit;border-radius:3px;padding:0 1px;}
   header.top .sp{flex:1;}
   .hbtns{display:flex;align-items:center;gap:.4rem;}
   .iconbtn{display:grid;place-items:center;width:36px;height:36px;background:var(--muted);border:1px solid var(--border);color:var(--text);border-radius:10px;cursor:pointer;transition:.15s;text-decoration:none;}
@@ -99,6 +109,39 @@
   .cb-notes li b{color:var(--head);font-family:var(--mono);font-size:.76rem;font-weight:600;}
   .kw{color:var(--accent);} .str{color:var(--ok);}
   @media(max-width:700px){.cb-body{flex-direction:column;}.cb-notes{flex-basis:auto;border-left:none;border-top:1px solid var(--border);}}
+
+  /* ---------- command builder ---------- */
+  .builder{border:1px solid var(--border);border-radius:12px;overflow:hidden;background:var(--code);margin:1rem 0;}
+  .bd-grid{display:grid;grid-template-columns:1fr 1fr;gap:.9rem 1rem;padding:1.1rem;}
+  .bd-field{display:flex;flex-direction:column;gap:.28rem;min-width:0;}
+  .bd-field label{font-size:.68rem;color:var(--faint);font-weight:700;letter-spacing:.05em;}
+  .bd-field input,.bd-field select{background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:.44rem .6rem;color:var(--text);font-size:.85rem;font-family:var(--sans);width:100%;}
+  .bd-field input:focus,.bd-field select:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 15%,transparent);}
+  .bd-full{grid-column:1/-1;}
+  .bd-sub{font-size:.68rem;color:var(--faint);font-weight:700;letter-spacing:.05em;margin:.3rem 0 .1rem;}
+  .bd-mods{display:flex;flex-wrap:wrap;gap:.4rem;}
+  .bd-chip{display:inline-flex;align-items:center;font-family:var(--mono);font-size:.74rem;color:var(--dim);background:var(--bg);border:1px solid var(--border);border-radius:20px;padding:.26rem .62rem;cursor:pointer;user-select:none;transition:.12s;}
+  .bd-chip input{position:absolute;opacity:0;pointer-events:none;}
+  .bd-chip.on{background:var(--accent-sub);border-color:var(--accent);color:var(--accent);font-weight:600;}
+  .bd-opts{display:flex;flex-wrap:wrap;gap:.5rem .9rem;}
+  .bd-toggle{display:inline-flex;align-items:center;gap:.45rem;font-size:.82rem;color:var(--text);cursor:pointer;}
+  .bd-toggle input{accent-color:var(--accent);width:15px;height:15px;}
+  .bd-nums{display:flex;flex-wrap:wrap;gap:.9rem;}
+  .bd-nums .bd-field{width:110px;}
+  .bd-out{border-top:1px solid var(--border);background:var(--term);padding:.85rem 1.05rem;display:flex;align-items:center;gap:.8rem;}
+  .bd-out code{flex:1;min-width:0;overflow-x:auto;white-space:pre;color:var(--termtx);font-family:var(--mono);font-size:.82rem;line-height:1.6;}
+  .bd-out .bd-cbtns{display:flex;gap:.4rem;flex-shrink:0;}
+  .bd-out button{background:transparent;border:1px solid rgba(255,255,255,.16);color:#aeb6c4;border-radius:7px;font-size:.68rem;font-family:var(--mono);padding:.28rem .6rem;cursor:pointer;transition:.15s;}
+  .bd-out button:hover{border-color:var(--accent);color:#fff;}
+  .bd-note{display:none;padding:.5rem 1.05rem;font-size:.78rem;color:var(--warn);border-top:1px solid var(--border);background:var(--warn-bg);}
+  @media(max-width:620px){.bd-grid{grid-template-columns:1fr;}}
+
+  /* ---------- use-case cards ---------- */
+  .usecase{border:1px solid var(--border);border-radius:11px;background:var(--muted);padding:.9rem 1.1rem;margin:1rem 0;}
+  .usecase .uc-top{display:flex;align-items:baseline;gap:.6rem;flex-wrap:wrap;margin-bottom:.1rem;}
+  .usecase h3{margin:0;font-size:1.02rem;}
+  .usecase .who{font-size:.74rem;font-family:var(--mono);color:var(--accent);}
+  .usecase p{margin:.15rem 0 .2rem;font-size:.88rem;color:var(--dim);}
 
   table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.86rem;}
   th,td{text-align:left;padding:.55rem .8rem;border:1px solid var(--border);vertical-align:top;}
@@ -166,7 +209,11 @@
     <b class="wordmark"><span class="w1">in</span><span class="w2">AD</span></b>
     <span class="chip">Docs</span>
   </div>
-  <div class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg>Search…<kbd>Ctrl K</kbd></div>
+  <div class="search">
+    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg>
+    <input id="searchInput" type="text" placeholder="Search docs…" autocomplete="off" spellcheck="false" aria-label="Search documentation">
+    <kbd>Ctrl K</kbd>
+  </div>
   <div class="sp"></div>
   <div class="hbtns">
     <button class="iconbtn" id="themeBtn" title="Toggle theme" aria-label="Toggle theme">
@@ -179,11 +226,12 @@
     </a>
   </div>
 </header>
+<div class="search-results" id="searchResults"></div>
 
 <div class="shell">
   <nav class="left" id="leftnav">
     <div class="grp"><div class="grp-h"><svg viewBox="0 0 24 24" fill="none"><path d="M5 19l2-6 9-9 3 3-9 9-6 2z"/><path d="M15 6l3 3"/></svg>Getting Started</div>
-      <a href="#intro">Introduction</a><a href="#install">Installation</a><a href="#quickstart">Quick start</a></div>
+      <a href="#intro">Introduction</a><a href="#install">Installation</a><a href="#quickstart">Quick start</a><a href="#builder">Command builder</a></div>
     <div class="grp"><div class="grp-h"><svg viewBox="0 0 24 24" fill="none"><path d="M4 5a2 2 0 012-2h5v16H6a2 2 0 00-2 2z"/><path d="M20 5a2 2 0 00-2-2h-5v16h5a2 2 0 012 2z"/></svg>Concepts</div>
       <a href="#lifecycle">Assessment lifecycle</a><a href="#sessions">Sessions &amp; archives</a></div>
     <div class="grp"><div class="grp-h"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>CLI Reference</div>
@@ -191,7 +239,7 @@
     <div class="grp"><div class="grp-h"><svg viewBox="0 0 24 24" fill="none"><path d="M4 6h10M18 6h2M4 12h2M10 12h10M4 18h7M15 18h5"/><circle cx="16" cy="6" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="13" cy="18" r="2"/></svg>Options</div>
       <a href="#target">Target &amp; connection</a><a href="#auth">Authentication</a><a href="#collection">Collection modules</a><a href="#perf">Performance &amp; logging</a><a href="#output">Output &amp; reporting</a><a href="#safety">Safety &amp; scope</a><a href="#profiles">Profiles</a></div>
     <div class="grp"><div class="grp-h"><svg viewBox="0 0 24 24" fill="none"><path d="M9 3L3 6v15l6-3 6 3 6-3V3l-6 3-6-3z"/><path d="M9 3v15M15 6v15"/></svg>Guides</div>
-      <a href="#session-mgmt">Session management</a><a href="#bloodhound">BloodHound export</a><a href="#workflows">Workflows</a></div>
+      <a href="#usecases">Use cases</a><a href="#session-mgmt">Session management</a><a href="#bloodhound">BloodHound export</a><a href="#workflows">Workflows</a></div>
     <div class="grp"><div class="grp-h"><svg viewBox="0 0 24 24" fill="none"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Reference</div>
       <a href="#troubleshoot">Troubleshooting</a><a href="#exit">Exit codes</a><a href="#limits">Limitations</a><a href="#index">Option index</a></div>
   </nav>
@@ -279,6 +327,75 @@ inad --domain example.local --dc dc01.example.local --dc-ip 10.20.30.40 \
         </div>
       </div>
       <div class="hint info"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><div>Always point <code>--nameserver</code> at the DC so <code>example.local</code> and its SRV records resolve.</div></div>
+    </section>
+
+    <!-- ========= COMMAND BUILDER ========= -->
+    <section id="builder"><h2><svg class="h2ic" viewBox="0 0 24 24" fill="none"><path d="M3 3h7v7H3zM14 3h7v7h-7zM14 14h7v7h-7zM3 14h7v7H3z"/></svg>Command builder</h2>
+      <p>Fill in your own target and options — the <code>inad</code> command updates live below. Copy it straight into your terminal. Nothing is sent anywhere; this runs entirely in your browser.</p>
+      <div class="builder">
+        <div class="bd-grid">
+          <div class="bd-field"><label for="bdMode">Mode</label>
+            <select id="bdMode"><option value="collect">collect (assess)</option><option value="doctor">doctor (diagnostics)</option></select></div>
+          <div class="bd-field"><label for="bdAuth">Authentication</label>
+            <select id="bdAuth"><option value="prompt">--password-prompt</option><option value="env">--password-env</option><option value="file">--credential-file</option><option value="no-pass">--no-pass (anonymous)</option></select></div>
+          <div class="bd-field"><label for="bdDomain">Domain</label><input id="bdDomain" placeholder="example.local"></div>
+          <div class="bd-field"><label for="bdUser">Username</label><input id="bdUser" placeholder="operator@example.local"></div>
+          <div class="bd-field"><label for="bdDc">DC hostname</label><input id="bdDc" placeholder="dc01.example.local"></div>
+          <div class="bd-field"><label for="bdDcip">DC IP</label><input id="bdDcip" placeholder="10.20.30.40"></div>
+          <div class="bd-field"><label for="bdNs">Nameserver</label><input id="bdNs" placeholder="10.20.30.40"></div>
+          <div class="bd-field"><label for="bdAuthVal">Env var / credential path <span style="color:var(--faint)">(if used)</span></label><input id="bdAuthVal" placeholder="INAD_PW  or  ./creds.toml"></div>
+
+          <div class="bd-full">
+            <div class="bd-sub">Collection modules</div>
+            <div class="bd-mods" id="bdMods">
+              <label class="bd-chip"><input type="checkbox" id="m_all" value="all">all</label>
+              <label class="bd-chip"><input type="checkbox" value="discovery">discovery</label>
+              <label class="bd-chip"><input type="checkbox" value="dns">dns</label>
+              <label class="bd-chip"><input type="checkbox" value="ldap">ldap</label>
+              <label class="bd-chip"><input type="checkbox" value="kerberos">kerberos</label>
+              <label class="bd-chip"><input type="checkbox" value="adcs">adcs</label>
+              <label class="bd-chip"><input type="checkbox" value="trusts">trusts</label>
+              <label class="bd-chip"><input type="checkbox" value="acl">acl</label>
+              <label class="bd-chip"><input type="checkbox" value="gpo">gpo</label>
+              <label class="bd-chip"><input type="checkbox" value="users">users</label>
+              <label class="bd-chip"><input type="checkbox" value="groups">groups</label>
+              <label class="bd-chip"><input type="checkbox" value="computers">computers</label>
+              <label class="bd-chip"><input type="checkbox" value="spns">spns</label>
+              <label class="bd-chip"><input type="checkbox" value="ous">ous</label>
+              <label class="bd-chip"><input type="checkbox" value="containers">containers</label>
+              <label class="bd-chip"><input type="checkbox" value="smb">smb</label>
+              <label class="bd-chip"><input type="checkbox" value="analyze">analyze</label>
+              <label class="bd-chip"><input type="checkbox" value="attack-paths">attack-paths</label>
+            </div>
+          </div>
+
+          <div class="bd-full">
+            <div class="bd-sub">Transport &amp; options</div>
+            <div class="bd-opts">
+              <label class="bd-toggle"><input type="checkbox" id="bdLdaps">--use-ldaps</label>
+              <label class="bd-toggle"><input type="checkbox" id="bdTlsNo">--tls-no-verify</label>
+              <label class="bd-toggle"><input type="checkbox" id="bdNoAuto">--no-auto-scope</label>
+              <label class="bd-toggle"><input type="checkbox" id="bdDry">--dry-run</label>
+              <label class="bd-toggle"><input type="checkbox" id="bdBh">--bloodhound</label>
+              <label class="bd-toggle"><input type="checkbox" id="bdExport">--export</label>
+              <label class="bd-toggle"><input type="checkbox" id="bdVerbose">--verbose</label>
+            </div>
+          </div>
+
+          <div class="bd-full">
+            <div class="bd-sub">Tuning</div>
+            <div class="bd-nums">
+              <div class="bd-field"><label for="bdTimeout">--timeout</label><input id="bdTimeout" type="number" min="1" placeholder="10"></div>
+              <div class="bd-field"><label for="bdDelay">--delay (ms)</label><input id="bdDelay" type="number" min="0" placeholder="0"></div>
+              <div class="bd-field"><label for="bdPage">--page-size</label><input id="bdPage" type="number" min="100" max="1000" placeholder="1000"></div>
+              <div class="bd-field" style="width:170px"><label for="bdZip">--zip-name</label><input id="bdZip" placeholder="my-assessment.zip"></div>
+            </div>
+          </div>
+        </div>
+        <div class="bd-note" id="bdNote"></div>
+        <div class="bd-out"><code id="bdOut">inad</code><div class="bd-cbtns"><button id="bdCopy">copy</button><button id="bdReset">reset</button></div></div>
+      </div>
+      <div class="hint info"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><div>Start with <b>doctor</b> mode to verify connectivity, then switch to <b>collect</b>. Toggle <b>--dry-run</b> first to preview before a real run.</div></div>
     </section>
 
     <section id="lifecycle"><h2><svg class="h2ic" viewBox="0 0 24 24" fill="none"><path d="M21 12a9 9 0 11-3-6.7"/><path d="M21 4v5h-5"/></svg>Assessment lifecycle</h2>
@@ -601,6 +718,72 @@ inad <span class="kw">--profile</span> example-local --username operator@example
       </div>
     </section>
 
+    <!-- ========= USE CASES ========= -->
+    <section id="usecases"><h2><svg class="h2ic" viewBox="0 0 24 24" fill="none"><path d="M12 3l9 4.5-9 4.5-9-4.5z"/><path d="M3 12l9 4.5 9-4.5M3 16.5L12 21l9-4.5"/></svg>Use cases by perspective</h2>
+      <p>The same tool fits several roles. Each card below gives the angle, why it's run that way, and a ready command — adapt the values, or build your own in the <a href="#builder">command builder</a>.</p>
+
+      <div class="usecase"><div class="uc-top"><h3>External pentest — first-pass triage</h3><span class="who">red team</span></div>
+        <p>Land on the DC, pull everything once over LDAPS, stay pinned to the named host.</p>
+        <div class="codeblock"><div class="cb-bar"><span class="cb-lang">bash</span><div class="cb-actions"><button class="cb-btn cb-copy"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy</button></div></div>
+          <div class="cb-body"><pre><code>inad --domain example.local --dc dc01.example.local --dc-ip 10.20.30.40 \
+  --nameserver 10.20.30.40 --username operator@example.local --password-prompt \
+  --use-ldaps --no-auto-scope --all</code></pre></div></div>
+      </div>
+
+      <div class="usecase"><div class="uc-top"><h3>Assumed breach — full map for BloodHound</h3><span class="who">red team</span></div>
+        <p>Everything, plus BloodHound CE data and CSV for offline graphing and reporting.</p>
+        <div class="codeblock"><div class="cb-bar"><span class="cb-lang">bash</span><div class="cb-actions"><button class="cb-btn cb-copy"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy</button></div></div>
+          <div class="cb-body"><pre><code>inad --domain example.local --dc dc01.example.local --dc-ip 10.20.30.40 \
+  --nameserver 10.20.30.40 --username operator@example.local --password-prompt \
+  --all --bloodhound --export</code></pre></div></div>
+      </div>
+
+      <div class="usecase"><div class="uc-top"><h3>Quiet, targeted run</h3><span class="who">red team · OPSEC</span></div>
+        <p>Only the privilege-relevant modules, throttled with a delay and a small page size.</p>
+        <div class="codeblock"><div class="cb-bar"><span class="cb-lang">bash</span><div class="cb-actions"><button class="cb-btn cb-copy"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy</button></div></div>
+          <div class="cb-body"><pre><code>inad --domain example.local --dc-ip 10.20.30.40 --nameserver 10.20.30.40 \
+  --username operator@example.local --password-prompt \
+  --no-auto-scope --acl --spns --attack-paths --delay 1500 --page-size 300</code></pre></div></div>
+      </div>
+
+      <div class="usecase"><div class="uc-top"><h3>Read-only audit &amp; report</h3><span class="who">blue team</span></div>
+        <p>Full inventory with an HTML report and CSV export for the findings tracker.</p>
+        <div class="codeblock"><div class="cb-bar"><span class="cb-lang">bash</span><div class="cb-actions"><button class="cb-btn cb-copy"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy</button></div></div>
+          <div class="cb-body"><pre><code>inad --domain example.local --dc dc01.example.local --dc-ip 10.20.30.40 \
+  --nameserver 10.20.30.40 --username operator@example.local --password-prompt \
+  --use-ldaps --all --format html --export</code></pre></div></div>
+      </div>
+
+      <div class="usecase"><div class="uc-top"><h3>Certificate services (ESC) review</h3><span class="who">specialist</span></div>
+        <p>Scope to AD CS templates and run the analysis pass for ESC findings only.</p>
+        <div class="codeblock"><div class="cb-bar"><span class="cb-lang">bash</span><div class="cb-actions"><button class="cb-btn cb-copy"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy</button></div></div>
+          <div class="cb-body"><pre><code>inad --domain example.local --dc-ip 10.20.30.40 --nameserver 10.20.30.40 \
+  --username operator@example.local --password-prompt --adcs --analyze</code></pre></div></div>
+      </div>
+
+      <div class="usecase"><div class="uc-top"><h3>Kerberos surface</h3><span class="who">specialist</span></div>
+        <p>Roastable accounts, delegation and SPNs — the Kerberoast / AS-REP picture.</p>
+        <div class="codeblock"><div class="cb-bar"><span class="cb-lang">bash</span><div class="cb-actions"><button class="cb-btn cb-copy"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy</button></div></div>
+          <div class="cb-body"><pre><code>inad --domain example.local --dc-ip 10.20.30.40 --nameserver 10.20.30.40 \
+  --username operator@example.local --password-prompt --kerberos --spns --analyze</code></pre></div></div>
+      </div>
+
+      <div class="usecase"><div class="uc-top"><h3>Drift monitoring</h3><span class="who">detection</span></div>
+        <p>Collect on a schedule, then diff the newest session against the previous one.</p>
+        <div class="codeblock"><div class="cb-bar"><span class="cb-lang">bash</span><div class="cb-actions"><button class="cb-btn cb-copy"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy</button></div></div>
+          <div class="cb-body"><pre><code>inad session list
+inad session compare &lt;old-id&gt; &lt;new-id&gt;</code></pre></div></div>
+      </div>
+
+      <div class="usecase"><div class="uc-top"><h3>Lab / CTF</h3><span class="who">learning</span></div>
+        <p>Probe anonymously first, then authenticate against a self-signed lab DC.</p>
+        <div class="codeblock"><div class="cb-bar"><span class="cb-lang">bash</span><div class="cb-actions"><button class="cb-btn cb-copy"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy</button></div></div>
+          <div class="cb-body"><pre><code>inad --dc-ip 10.20.30.40 --nameserver 10.20.30.40 --no-pass --discovery
+inad --domain example.local --dc-ip 10.20.30.40 --nameserver 10.20.30.40 \
+  --username operator@example.local --password-prompt --use-ldaps --tls-no-verify --all</code></pre></div></div>
+      </div>
+    </section>
+
     <section id="session-mgmt"><h2><svg class="h2ic" viewBox="0 0 24 24" fill="none"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg>Session management</h2>
       <div class="codeblock">
         <div class="cb-bar"><span class="cb-lang">bash</span><div class="cb-actions">
@@ -732,6 +915,7 @@ inad session compare &lt;old-id&gt; &lt;new-id&gt;</code></pre>
   const root=document.documentElement, tb=document.getElementById('themeBtn');
   tb.onclick=()=>root.setAttribute('data-theme', root.getAttribute('data-theme')==='light'?'dark':'light');
 
+  // code-block copy + notes
   document.querySelectorAll('.codeblock').forEach(cb=>{
     const code=cb.querySelector('pre code');
     const copy=cb.querySelector('.cb-copy');
@@ -742,6 +926,102 @@ inad session compare &lt;old-id&gt; &lt;new-id&gt;</code></pre>
   const hc=document.getElementById('helpCopy');
   hc.onclick=()=>navigator.clipboard.writeText(document.getElementById('helpText').innerText).then(()=>{hc.textContent='copied';setTimeout(()=>hc.textContent='copy',1200);});
 
+  /* ---------- search ---------- */
+  const si=document.getElementById('searchInput'), sr=document.getElementById('searchResults');
+  const idx=[];
+  document.querySelectorAll('main section[id]').forEach(sec=>{
+    const h2=sec.querySelector('h2'); const t=h2?h2.textContent.trim():sec.id;
+    idx.push({t, s:'Section', href:'#'+sec.id});
+    sec.querySelectorAll('h3[id]').forEach(h=>idx.push({t:h.textContent.trim(), s:t, href:'#'+h.id}));
+    sec.querySelectorAll('dl.flags dt').forEach(dt=>idx.push({t:dt.textContent.trim(), s:t+' · option', href:'#'+sec.id}));
+  });
+  const esc=x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+  const escHtml=x=>x.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  let sel=-1;
+  function render(q){
+    q=q.trim();
+    if(!q){sr.classList.remove('show');sr.innerHTML='';sel=-1;return;}
+    const re=new RegExp(esc(q),'i');
+    const cur=idx.filter(e=>re.test(e.t)||re.test(e.s)).slice(0,20);
+    if(!cur.length){sr.innerHTML='<div class="r-empty">No matches for “'+escHtml(q)+'”</div>';sr.classList.add('show');return;}
+    sr.innerHTML=cur.map((e,i)=>{
+      const hi=escHtml(e.t).replace(new RegExp(esc(escHtml(q)),'i'),m=>'<mark>'+m+'</mark>');
+      return '<a href="'+e.href+'" data-i="'+i+'"><span class="r-t">'+hi+'</span><span class="r-s">'+escHtml(e.s)+'</span></a>';
+    }).join('');
+    sel=-1; sr.classList.add('show');
+  }
+  si.addEventListener('input',()=>render(si.value));
+  si.addEventListener('focus',()=>{if(si.value)render(si.value);});
+  si.addEventListener('keydown',e=>{
+    const items=[...sr.querySelectorAll('a')];
+    if(e.key==='ArrowDown'){e.preventDefault();sel=Math.min(sel+1,items.length-1);}
+    else if(e.key==='ArrowUp'){e.preventDefault();sel=Math.max(sel-1,0);}
+    else if(e.key==='Enter'){e.preventDefault();(items[sel]||items[0])&&(items[sel]||items[0]).click();return;}
+    else if(e.key==='Escape'){si.value='';render('');si.blur();return;}
+    items.forEach((a,i)=>a.classList.toggle('sel',i===sel));
+    if(items[sel])items[sel].scrollIntoView({block:'nearest'});
+  });
+  sr.addEventListener('click',()=>{sr.classList.remove('show');si.value='';});
+  document.addEventListener('keydown',e=>{
+    if((e.ctrlKey||e.metaKey)&&(e.key==='k'||e.key==='K'||e.key==='s'||e.key==='S')){e.preventDefault();si.focus();si.select();}
+  });
+  document.addEventListener('click',e=>{if(!e.target.closest('.search')&&!e.target.closest('.search-results'))sr.classList.remove('show');});
+
+  /* ---------- command builder ---------- */
+  const B=id=>document.getElementById(id);
+  const bdOut=B('bdOut');
+  function buildCmd(){
+    const v=id=>B(id).value.trim(), ck=id=>B(id).checked;
+    const mode=B('bdMode').value, auth=B('bdAuth').value;
+    let p=['inad'], note='';
+    if(mode==='doctor') p.push('doctor');
+    if(v('bdDomain')) p.push('--domain',v('bdDomain'));
+    if(v('bdDc')) p.push('--dc',v('bdDc'));
+    if(v('bdDcip')) p.push('--dc-ip',v('bdDcip'));
+    if(v('bdNs')) p.push('--nameserver',v('bdNs'));
+    if(auth==='no-pass'){p.push('--no-pass');}
+    else{
+      if(v('bdUser')) p.push('--username',v('bdUser'));
+      if(auth==='prompt') p.push('--password-prompt');
+      else if(auth==='env') p.push('--password-env', v('bdAuthVal')||'INAD_PW');
+      else if(auth==='file') p.push('--credential-file', v('bdAuthVal')||'./creds.toml');
+    }
+    if(ck('bdLdaps')) p.push('--use-ldaps');
+    if(ck('bdTlsNo')) p.push('--tls-no-verify');
+    if(mode==='collect'){
+      if(ck('m_all')) p.push('--all');
+      else{
+        const mods=[...document.querySelectorAll('#bdMods input:checked')].map(c=>c.value).filter(x=>x!=='all');
+        if(!mods.length) note='Pick at least one module, or toggle “all”.';
+        mods.forEach(m=>p.push('--'+m));
+      }
+      if(ck('bdNoAuto')) p.push('--no-auto-scope');
+      if(ck('bdBh')) p.push('--bloodhound');
+      if(ck('bdExport')) p.push('--export');
+      if(ck('bdDry')) p.push('--dry-run');
+    }
+    if(ck('bdVerbose')) p.push('--verbose');
+    const to=v('bdTimeout'); if(to && to!=='10') p.push('--timeout',to);
+    const dl=v('bdDelay'); if(dl && dl!=='0') p.push('--delay',dl);
+    const ps=v('bdPage'); if(ps && ps!=='1000') p.push('--page-size',ps);
+    const zn=v('bdZip'); if(zn) p.push('--zip-name',zn);
+    bdOut.textContent=p.join(' ');
+    const n=B('bdNote'); n.textContent=note; n.style.display=note?'block':'none';
+  }
+  document.querySelectorAll('.builder input,.builder select').forEach(el=>el.addEventListener('input',buildCmd));
+  document.querySelectorAll('.bd-chip').forEach(ch=>{const i=ch.querySelector('input');const sync=()=>ch.classList.toggle('on',i.checked);i.addEventListener('change',sync);sync();});
+  B('m_all').addEventListener('change',()=>{const on=B('m_all').checked;
+    document.querySelectorAll('#bdMods input:not(#m_all)').forEach(c=>{c.disabled=on;c.closest('.bd-chip').style.opacity=on?'.45':'1';});});
+  B('bdCopy').onclick=()=>navigator.clipboard.writeText(bdOut.textContent).then(()=>{B('bdCopy').textContent='copied';setTimeout(()=>B('bdCopy').textContent='copy',1200);});
+  B('bdReset').onclick=()=>{
+    document.querySelectorAll('.builder input').forEach(i=>{if(i.type==='checkbox')i.checked=false;else i.value='';});
+    document.querySelectorAll('.bd-chip').forEach(c=>{c.classList.remove('on');c.style.opacity='1';});
+    document.querySelectorAll('#bdMods input').forEach(c=>c.disabled=false);
+    B('bdMode').value='collect';B('bdAuth').value='prompt';buildCmd();
+  };
+  buildCmd();
+
+  /* ---------- scrollspy, on-this-page, pager ---------- */
   const sections=[...document.querySelectorAll('main section[id]')];
   const navLinks=new Map([...document.querySelectorAll('nav.left a')].map(a=>[a.getAttribute('href').slice(1),a]));
   const onpage=document.getElementById('onpage');
