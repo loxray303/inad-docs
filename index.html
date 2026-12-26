@@ -136,7 +136,6 @@
   .kw{color:var(--accent);} .str{color:var(--ok);}
   @media(max-width:700px){.cb-body{flex-direction:column;}.cb-notes{flex-basis:auto;border-left:none;border-top:1px solid var(--border);}}
 
-  /* command builder */
   .builder{border:1px solid var(--border);border-radius:var(--r);overflow:hidden;background:var(--panel);margin:1.1rem 0;box-shadow:var(--shadow);}
   .bd-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem 1.1rem;padding:1.3rem;}
   .bd-field{display:flex;flex-direction:column;gap:.3rem;min-width:0;}
@@ -163,7 +162,6 @@
   .bd-note{display:none;padding:.55rem 1.1rem;font-size:.78rem;color:var(--warn);border-top:1px solid var(--border);background:var(--warn-bg);}
   @media(max-width:620px){.bd-grid{grid-template-columns:1fr;}}
 
-  /* use-case cards */
   .usecase{border:1px solid var(--border);border-radius:var(--r);background:var(--panel);padding:1rem 1.2rem;margin:1.1rem 0;transition:.16s;box-shadow:var(--shadow);}
   .usecase:hover{border-color:color-mix(in srgb,var(--accent) 35%,transparent);transform:translateY(-1px);}
   .usecase .uc-top{display:flex;align-items:baseline;gap:.6rem;flex-wrap:wrap;margin-bottom:.1rem;}
@@ -242,7 +240,7 @@
       <svg class="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
       <svg class="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
     </button>
-    <a class="ghcta" href="https://github.com/inteleon404/inad" target="_blank" rel="noopener" title="View on GitHub">
+    <a class="ghcta" href="https://github.com/Inteleon404/inad" target="_blank" rel="noopener" title="View on GitHub">
       <svg viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.6 2 12.3c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.7.3-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.3 9.3 0 015 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .3.3.6.9.6 1.9v2.8c0 .3.2.6.7.5A10.3 10.3 0 0022 12.3C22 6.6 17.5 2 12 2z"/></svg>
       <span>GitHub</span>
     </a>
@@ -255,11 +253,11 @@
     <div class="grp"><div class="grp-h"><svg viewBox="0 0 24 24" fill="none"><path d="M5 19l2-6 9-9 3 3-9 9-6 2z"/><path d="M15 6l3 3"/></svg>Getting Started</div>
       <a href="#intro">Introduction</a><a href="#install">Installation</a><a href="#quickstart">Quick start</a><a href="#builder">Command builder</a></div>
     <div class="grp"><div class="grp-h"><svg viewBox="0 0 24 24" fill="none"><path d="M4 5a2 2 0 012-2h5v16H6a2 2 0 00-2 2z"/><path d="M20 5a2 2 0 00-2-2h-5v16h5a2 2 0 012 2z"/></svg>Concepts</div>
-      <a href="#lifecycle">Assessment lifecycle</a><a href="#sessions">Sessions &amp; archives</a></div>
+      <a href="#lifecycle">Assessment lifecycle</a><a href="#sessions">Sessions &amp; archives</a><a href="#packages">The two packages</a></div>
     <div class="grp"><div class="grp-h"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>CLI Reference</div>
       <a href="#cli">Command structure</a><a href="#doctor">doctor</a><a href="#help">Full --help output</a></div>
     <div class="grp"><div class="grp-h"><svg viewBox="0 0 24 24" fill="none"><path d="M4 6h10M18 6h2M4 12h2M10 12h10M4 18h7M15 18h5"/><circle cx="16" cy="6" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="13" cy="18" r="2"/></svg>Options</div>
-      <a href="#target">Target &amp; connection</a><a href="#auth">Authentication</a><a href="#collection">Collection modules</a><a href="#perf">Performance &amp; logging</a><a href="#output">Output &amp; reporting</a><a href="#safety">Safety &amp; scope</a><a href="#profiles">Profiles</a></div>
+      <a href="#target">Target &amp; connection</a><a href="#auth">Authentication</a><a href="#transport">Transport</a><a href="#collection">Collection modules</a><a href="#bloodhound-opt">BloodHound output</a><a href="#output">Output &amp; reporting</a><a href="#perf">Performance &amp; logging</a><a href="#safety">Safety &amp; scope</a><a href="#profiles">Profiles</a></div>
     <div class="grp"><div class="grp-h"><svg viewBox="0 0 24 24" fill="none"><path d="M9 3L3 6v15l6-3 6 3 6-3V3l-6 3-6-3z"/><path d="M9 3v15M15 6v15"/></svg>Guides</div>
       <a href="#usecases">Use cases</a><a href="#session-mgmt">Session management</a><a href="#bloodhound">BloodHound export</a><a href="#workflows">Workflows</a></div>
     <div class="grp"><div class="grp-h"><svg viewBox="0 0 24 24" fill="none"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Reference</div>
@@ -267,22 +265,23 @@
   </nav>
 
   <main id="content">
-    <div class="crumb"><a href="#intro">Docs</a> &nbsp;/&nbsp; <b>inAD v0.1.0</b></div>
+    <div class="crumb"><a href="#intro">Docs</a> &nbsp;/&nbsp; <b>inAD v0.1.1</b></div>
     <h1><span class="wordmark"><span class="w1">in</span><span class="w2">AD</span></span> Documentation</h1>
-    <p class="lead">Active Directory Intelligence Framework — a read-only tool that authenticates to a domain controller, collects the directory, and reports its weaknesses and attack paths in one archive.</p>
+    <p class="lead">Active Directory Intelligence Framework — a read-only tool that authenticates to a domain controller, collects the directory, and leaves one file behind: by default an upload-ready BloodHound CE ZIP, or a full session archive with <code>--full-session</code>.</p>
     <div class="repobadges">
-      <a href="https://github.com/inteleon404/inad" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.6 2 12.3c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.7.3-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.3 9.3 0 015 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .3.3.6.9.6 1.9v2.8c0 .3.2.6.7.5A10.3 10.3 0 0022 12.3C22 6.6 17.5 2 12 2z"/></svg>inteleon404/inad</a>
-      <a href="#install">Rust · v0.1.0</a>
+      <a href="https://github.com/Inteleon404/inad" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.6 2 12.3c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.7.3-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.3 9.3 0 015 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .3.3.6.9.6 1.9v2.8c0 .3.2.6.7.5A10.3 10.3 0 0022 12.3C22 6.6 17.5 2 12 2z"/></svg>Inteleon404/inad</a>
+      <a href="#install">Rust · v0.1.1</a>
       <a href="#limits">Read-only</a>
     </div>
     <div class="hint danger"><svg viewBox="0 0 24 24"><path d="M10.3 3.9l-8 14A2 2 0 004 21h16a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg><div><b>Authorized use only.</b> Run inAD against a domain you own or are contracted, in writing, to assess. Examples use <code>example.local</code>, <code>dc01.example.local</code> and <code>10.20.30.40</code>.</div></div>
 
     <section id="intro"><h2><svg class="h2ic" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4M12 8h.01"/></svg>Introduction</h2>
-      <p>inAD condenses the first-pass directory audit of an Active Directory engagement into a single command. One authenticated LDAP session reads users, groups, computers, OUs, group policy, trusts, access-control descriptors and certificate templates, and a rule engine derives findings and attack paths from that snapshot. Collection is strictly read-only; analysis runs on the collected data, so the same snapshot can be re-examined offline. Source lives at <a href="https://github.com/inteleon404/inad" target="_blank" rel="noopener">github.com/inteleon404/inad</a>.</p>
+      <p>inAD condenses the first-pass directory audit of an Active Directory engagement into a single command. One authenticated LDAP session reads users, groups, computers, OUs, group policy, trusts, access-control descriptors and certificate templates, and a rule engine derives findings and attack paths from that snapshot. Collection is strictly read-only; analysis runs on the collected data, so the same snapshot can be re-examined offline. Source lives at <a href="https://github.com/Inteleon404/inad" target="_blank" rel="noopener">github.com/Inteleon404/inad</a>.</p>
+      <p>A plain run produces one upload-ready <b>BloodHound CE ingest ZIP</b>; add <code>--full-session</code> for the complete archive with the data, findings and reports.</p>
       <h3 id="intro-terms">Terminology</h3>
       <table>
         <tr><th>Term</th><th>Meaning</th></tr>
-        <tr><td>Session</td><td>One collection run, stored locally and written to a ZIP archive.</td></tr>
+        <tr><td>Session</td><td>One collection run, stored locally. Written to the ingest ZIP, or the full session archive with <code>--full-session</code>.</td></tr>
         <tr><td>Module</td><td>A single assessment unit selected by a flag (e.g. <code>--acl</code>).</td></tr>
         <tr><td>Snapshot</td><td>The in-memory directory model from which findings derive.</td></tr>
         <tr><td>Scope</td><td>The set of hosts inAD is permitted to contact.</td></tr>
@@ -290,18 +289,27 @@
     </section>
 
     <section id="install"><h2><svg class="h2ic" viewBox="0 0 24 24" fill="none"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><path d="M7 10l5 5 5-5M12 15V3"/></svg>Installation</h2>
-      <h3 id="install-prereq">Prerequisites</h3>
-      <p>A Rust toolchain (via the pinned <code>rust-toolchain.toml</code>), a C build environment, and a reachable domain controller to assess.</p>
+      <h3 id="install-deb">Debian · Kali · Parrot · Ubuntu (amd64)</h3>
+      <div class="codeblock">
+        <div class="cb-bar"><span class="cb-lang">bash</span><div class="cb-actions">
+          <button class="cb-btn cb-copy" title="Copy"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy</button></div></div>
+        <div class="cb-body">
+<pre><code>sudo dpkg -i inad_0.1.1-1_amd64.deb
+inad --version</code></pre>
+        </div>
+      </div>
+      <h3 id="install-prereq">From source — prerequisites</h3>
+      <p>A Rust toolchain (via the pinned <code>rust-toolchain.toml</code>; Rust 1.89+), a C build environment, and a reachable domain controller to assess.</p>
       <h3 id="install-clone">Clone from GitHub</h3>
       <div class="codeblock">
         <div class="cb-bar"><span class="cb-lang">bash</span><div class="cb-actions">
           <button class="cb-btn cb-note" title="Show notes"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H8l-5 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>Notes</button>
           <button class="cb-btn cb-copy" title="Copy"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy</button></div></div>
         <div class="cb-body">
-<pre><code>git clone https://github.com/inteleon404/inad
+<pre><code>git clone https://github.com/Inteleon404/inad
 cd inad</code></pre>
           <aside class="cb-notes"><div class="nh"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H8l-5 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>Notes</div>
-            <ul><li>Clones the official repo <b>inteleon404/inad</b>.</li>
+            <ul><li>Clones the official repo <b>Inteleon404/inad</b>.</li>
             <li>All build commands below run from inside this directory.</li></ul></aside>
         </div>
       </div>
@@ -312,19 +320,12 @@ cd inad</code></pre>
           <button class="cb-btn cb-copy" title="Copy"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy</button></div></div>
         <div class="cb-body">
 <pre><code>cargo build <span class="kw">--release</span> <span class="kw">--locked</span>
-cargo install <span class="kw">--path</span> . <span class="kw">--locked</span></code></pre>
+cargo install <span class="kw">--path</span> . <span class="kw">--locked</span>
+inad --version                            <span class="x"># inad 0.1.1</span>
+inad doctor --offline                     <span class="x"># local environment; writes no file</span></code></pre>
           <aside class="cb-notes"><div class="nh"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H8l-5 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>Notes</div>
             <ul><li><b>cargo install</b> places the binary at <code>~/.cargo/bin/inad</code>.</li>
             <li><b>--locked</b> pins versions from <code>Cargo.lock</code> for a reproducible build.</li></ul></aside>
-        </div>
-      </div>
-      <h3 id="install-path">PATH &amp; shadowed binaries</h3>
-      <div class="codeblock">
-        <div class="cb-bar"><span class="cb-lang">bash</span><div class="cb-actions">
-          <button class="cb-btn cb-copy" title="Copy"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy</button></div></div>
-        <div class="cb-body">
-<pre><code>type -a inad
-echo <span class="str">'export PATH="$HOME/.cargo/bin:$PATH"'</span> &gt;&gt; ~/.zshrc &amp;&amp; source ~/.zshrc</code></pre>
         </div>
       </div>
       <div class="hint warn"><svg viewBox="0 0 24 24"><path d="M10.3 3.9l-8 14A2 2 0 004 21h16a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg><div><b>Heads up.</b> If <code>type -a inad</code> lists two paths, the first wins. Remove or rename any stale copy (e.g. <code>/usr/local/bin/inad</code>).</div></div>
@@ -337,18 +338,19 @@ echo <span class="str">'export PATH="$HOME/.cargo/bin:$PATH"'</span> &gt;&gt; ~/
           <button class="cb-btn cb-copy" title="Copy"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy</button></div></div>
         <div class="cb-body">
 <pre><code>inad doctor --domain example.local --dc dc01.example.local --dc-ip 10.20.30.40 \
-  --nameserver 10.20.30.40 --username operator@example.local --password-prompt
+  --nameserver 10.20.30.40 -u operator@example.local --password-prompt
 inad --domain example.local --dc dc01.example.local --dc-ip 10.20.30.40 \
-  --nameserver 10.20.30.40 --username operator@example.local --password-prompt --all --dry-run
+  --nameserver 10.20.30.40 -u operator@example.local --password-prompt --dry-run
 inad --domain example.local --dc dc01.example.local --dc-ip 10.20.30.40 \
-  --nameserver 10.20.30.40 --username operator@example.local --password-prompt --all</code></pre>
+  --nameserver 10.20.30.40 -u operator@example.local --password-prompt</code></pre>
           <aside class="cb-notes"><div class="nh"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H8l-5 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>Notes</div>
             <ul><li><b>1</b> Diagnostics — check environment &amp; connectivity.</li>
             <li><b>2</b> Preview — show the plan without running (<code>--dry-run</code>).</li>
-            <li><b>3</b> Collect — run the full assessment.</li></ul></aside>
+            <li><b>3</b> Collect — a plain run writes <code>inAD-BloodHound-&lt;DOMAIN&gt;-&lt;id&gt;.zip</code>.</li>
+            <li>Add <b>--full-session</b> (or <b>--all</b>) for the full archive.</li></ul></aside>
         </div>
       </div>
-      <div class="hint info"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><div>Always point <code>--nameserver</code> at the DC so <code>example.local</code> and its SRV records resolve.</div></div>
+      <div class="hint info"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><div>Point <code>--nameserver</code> at the DC so <code>example.local</code> and its SRV records resolve. The transport is auto-detected — no <code>--use-ldaps</code>/<code>--port</code> needed in most cases.</div></div>
     </section>
 
     <!-- ========= COMMAND BUILDER ========= -->
@@ -398,7 +400,7 @@ inad --domain example.local --dc dc01.example.local --dc-ip 10.20.30.40 \
               <label class="bd-toggle"><input type="checkbox" id="bdTlsNo">--tls-no-verify</label>
               <label class="bd-toggle"><input type="checkbox" id="bdNoAuto">--no-auto-scope</label>
               <label class="bd-toggle"><input type="checkbox" id="bdDry">--dry-run</label>
-              <label class="bd-toggle"><input type="checkbox" id="bdBh">--bloodhound</label>
+              <label class="bd-toggle"><input type="checkbox" id="bdFull">--full-session</label>
               <label class="bd-toggle"><input type="checkbox" id="bdExport">--export</label>
               <label class="bd-toggle"><input type="checkbox" id="bdVerbose">--verbose</label>
             </div>
@@ -417,23 +419,40 @@ inad --domain example.local --dc dc01.example.local --dc-ip 10.20.30.40 \
         <div class="bd-note" id="bdNote"></div>
         <div class="bd-out"><code id="bdOut">inad</code><div class="bd-cbtns"><button id="bdCopy">copy</button><button id="bdReset">reset</button></div></div>
       </div>
-      <div class="hint info"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><div>Start with <b>doctor</b> mode to verify connectivity, then switch to <b>collect</b>. Toggle <b>--dry-run</b> first to preview before a real run.</div></div>
+      <div class="hint info"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><div>A plain collect writes the BloodHound ingest ZIP. Toggle <b>--full-session</b> for the complete archive, or <b>--dry-run</b> to preview first.</div></div>
     </section>
 
     <section id="lifecycle"><h2><svg class="h2ic" viewBox="0 0 24 24" fill="none"><path d="M21 12a9 9 0 11-3-6.7"/><path d="M21 4v5h-5"/></svg>Assessment lifecycle</h2>
       <table>
         <tr><th>Stage</th><th>Description</th></tr>
         <tr><td>Resolve</td><td>Domain/DC resolved via <code>--nameserver</code>, including SRV lookups.</td></tr>
-        <tr><td>Connect</td><td>TCP connect and LDAP simple bind; StartTLS/LDAPS negotiated.</td></tr>
+        <tr><td>Connect</td><td>Transport auto-detected (LDAPS 636 → GC-over-TLS 3269 → StartTLS 389 → GC 3268) and LDAP simple bind.</td></tr>
         <tr><td>Collect</td><td>Each selected module pages the directory over one LDAP session.</td></tr>
         <tr><td>Analyse</td><td>Rules run over the snapshot; findings and attack paths are built.</td></tr>
-        <tr><td>Archive</td><td>Data and reports are zipped and checksummed; the session is recorded.</td></tr>
+        <tr><td>Package</td><td>Either the BloodHound ingest ZIP (default) or the full session archive (<code>--full-session</code>) is written and checksummed; the session is recorded.</td></tr>
       </table>
     </section>
 
     <section id="sessions"><h2><svg class="h2ic" viewBox="0 0 24 24" fill="none"><path d="M21 8V6a2 2 0 00-2-2H5a2 2 0 00-2 2v2"/><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M12 12v4M10 14h4"/></svg>Sessions &amp; archives</h2>
-      <p>Each run is saved to a local session database and written to <code>INAD-Session-&lt;DOMAIN&gt;-&lt;id&gt;.zip</code>. The archive always contains <code>report.json</code>, <code>report.md</code> and <code>report.html</code> plus the raw data, and carries a SHA-256 checksum. Sessions can be re-opened to regenerate reports or re-run analysis with no further network traffic.</p>
+      <p>Each run is saved to a local session database. A plain run writes an upload-ready <code>inAD-BloodHound-&lt;DOMAIN&gt;-&lt;id&gt;.zip</code> — the nine BloodHound CE JSON files at the root, nothing else. With <code>--full-session</code> you also get <code>INAD-Session-&lt;DOMAIN&gt;-&lt;id&gt;.zip</code>, which always contains <code>report.json</code>, <code>report.md</code> and <code>report.html</code> plus the raw data, and carries a SHA-256 manifest. Full-session archives can be re-opened to regenerate reports or re-run analysis with no further network traffic.</p>
       <div class="hint success"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l2.5 2.5L16 9"/></svg><div><b>Read-only by default.</b> inAD performs no directory writes, requests no secret attributes, and limits anonymous binds to the rootDSE.</div></div>
+    </section>
+
+    <section id="packages"><h2><svg class="h2ic" viewBox="0 0 24 24" fill="none"><path d="M21 16V8a2 2 0 00-1-1.7l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.7l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><path d="M3.3 7L12 12l8.7-5M12 22V12"/></svg>The two packages</h2>
+      <h3 id="pkg-ingest">The ingest ZIP — <code>inAD-BloodHound-&lt;DOMAIN&gt;-&lt;id&gt;.zip</code> (default)</h3>
+      <div class="treebox"><span class="x">├──</span> users.json  groups.json  computers.json  domains.json
+<span class="x">├──</span> ous.json  containers.json  gpos.json
+<span class="x">└──</span> enterprisecas.json  certtemplates.json</div>
+      <p>Nine files at the root, and nothing else: no manifest, no metadata, no report. Built in a temporary file, verified by reading every entry back, then moved into place; an existing file is never overwritten.</p>
+      <h3 id="pkg-session">The session archive — <code>INAD-Session-&lt;DOMAIN&gt;-&lt;id&gt;.zip</code> (<code>--full-session</code>)</h3>
+      <div class="treebox"><span class="x">├──</span> <span class="c">manifest.json</span>     every file with its size and SHA-256
+<span class="x">├──</span> <span class="d">metadata/</span>         session, target and per-module status
+<span class="x">├──</span> <span class="d">bloodhound/</span>       the nine CE files (same as the default ingest ZIP)
+<span class="x">├──</span> <span class="d">data/</span>             the collected directory, as JSON
+<span class="x">├──</span> <span class="d">exports/</span>          with --export or --format csv
+<span class="x">├──</span> <span class="d">logs/</span>
+<span class="x">└──</span> <span class="d">reports/</span>          report.html · report.md · report.json</div>
+      <p>Only files actually produced appear in the archive. Layout, integrity and guarantees are in <a href="https://github.com/Inteleon404/inad/blob/main/docs/zip-export.md" target="_blank" rel="noopener"><code>docs/zip-export.md</code></a>.</p>
     </section>
 
     <section id="cli"><h2><svg class="h2ic" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>Command structure</h2>
@@ -442,11 +461,12 @@ inad --domain example.local --dc dc01.example.local --dc-ip 10.20.30.40 \
           <button class="cb-btn cb-copy" title="Copy"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy</button></div></div>
         <div class="cb-body"><pre><code>inad [OPTIONS] [COMMAND]</code></pre></div>
       </div>
-      <p>With no <code>COMMAND</code>, inAD performs collection. Subcommands manage saved state.</p>
+      <p>With no <code>COMMAND</code>, inAD performs collection and writes the BloodHound ingest ZIP. Subcommands manage saved state and alternative outputs.</p>
       <div class="treebox"><span class="c">inad</span>
-├─ <span class="x">(no subcommand)</span>   collect &amp; assess a live domain
+├─ <span class="x">(no subcommand)</span>   collect &amp; write the BloodHound ingest ZIP
+├─ <span class="c">bloodhound</span>      collect for BloodHound CE / rebuild its ingest ZIP from a session
 ├─ <span class="c">doctor</span>          environment &amp; connectivity diagnostics
-├─ <span class="c">session</span>         manage saved sessions (list / show / compare)
+├─ <span class="c">session</span>         manage saved sessions (list / show / compare / validate / export)
 ├─ <span class="c">profile</span>         manage saved target profiles
 ├─ <span class="c">analyze</span>         re-run analysis over a saved session
 ├─ <span class="c">export</span>          export a saved session's data
@@ -455,6 +475,7 @@ inad --domain example.local --dc dc01.example.local --dc-ip 10.20.30.40 \
       <h3 id="cli-subs">Subcommands</h3>
       <table>
         <tr><th>Command</th><th>Description</th></tr>
+        <tr><td><code>bloodhound</code></td><td>Collect for BloodHound CE, or rebuild its ingest ZIP from a saved session (<code>--from-session</code>).</td></tr>
         <tr><td><code>profile</code></td><td>Manage saved target profiles.</td></tr>
         <tr><td><code>session</code></td><td>Manage saved assessment sessions (ZIP archives).</td></tr>
         <tr><td><code>doctor</code></td><td>Run environment and connectivity diagnostics.</td></tr>
@@ -465,18 +486,18 @@ inad --domain example.local --dc dc01.example.local --dc-ip 10.20.30.40 \
     </section>
 
     <section id="doctor"><h2><svg class="h2ic" viewBox="0 0 24 24" fill="none"><path d="M3 12h4l2 5 4-12 2 7h6"/></svg>doctor</h2>
-      <p>Validates the local environment, DNS, and connectivity to every AD port on the controller (88, 389, 636, 3268, 3269, 135, 53, 445). Run it before an assessment; it reads nothing from the directory.</p>
+      <p>Validates the local environment, DNS, and connectivity to every AD port on the controller (88, 389, 636, 3268, 3269, 135, 53, 445), and walks each LDAP transport candidate in the order a collection tries them. Run it before an assessment; it reads nothing from the directory.</p>
       <div class="codeblock">
         <div class="cb-bar"><span class="cb-lang">bash</span><div class="cb-actions">
           <button class="cb-btn cb-note" title="Show notes"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H8l-5 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>Notes</button>
           <button class="cb-btn cb-copy" title="Copy"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy</button></div></div>
         <div class="cb-body">
-<pre><code>inad doctor <span class="kw">--dc-ip</span> 10.20.30.40 <span class="kw">--nameserver</span> 10.20.30.40 <span class="kw">--no-pass</span>
+<pre><code>inad doctor <span class="kw">--offline</span>
 inad doctor <span class="kw">--domain</span> example.local <span class="kw">--dc</span> dc01.example.local <span class="kw">--dc-ip</span> 10.20.30.40 \
-  <span class="kw">--nameserver</span> 10.20.30.40 <span class="kw">--username</span> operator@example.local <span class="kw">--password-prompt</span></code></pre>
+  <span class="kw">--nameserver</span> 10.20.30.40 <span class="kw">-u</span> operator@example.local <span class="kw">--password-prompt</span></code></pre>
           <aside class="cb-notes"><div class="nh"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H8l-5 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>Notes</div>
-            <ul><li><b>Line 1</b> Anonymous reachability probe.</li>
-            <li><b>Line 2</b> Full check with credentials.</li>
+            <ul><li><b>--offline</b> local checks only, writes nothing.</li>
+            <li><b>Line 2</b> full check with DNS, ports and the LDAP session.</li>
             <li>Add <code>--format json</code> for machine output.</li></ul></aside>
         </div>
       </div>
@@ -491,55 +512,54 @@ inad doctor <span class="kw">--domain</span> example.local <span class="kw">--dc
 <span class="ds">Usage:</span> inad [OPTIONS] [COMMAND]
 
 <span class="g2">Commands:</span>
-  <span class="fl">profile</span>  Manage saved target profiles
-  <span class="fl">session</span>  Manage saved assessment sessions (ZIP archives)
-  <span class="fl">doctor</span>   Run environment and connectivity diagnostics
-  <span class="fl">analyze</span>  Re-run the analysis over a saved session
-  <span class="fl">export</span>   Export a saved session's data (writes a new ZIP, or prints to stdout)
-  <span class="fl">report</span>   Regenerate the report of a saved session (writes a new ZIP, or prints to stdout)
-  <span class="fl">help</span>     Print this message or the help of the given subcommand(s)
+  <span class="fl">profile</span>     Manage saved target profiles
+  <span class="fl">session</span>     Manage saved assessment sessions (ZIP archives)
+  <span class="fl">bloodhound</span>  Collect for BloodHound CE, or rebuild its ingest ZIP from a saved session
+  <span class="fl">doctor</span>      Run environment and connectivity diagnostics
+  <span class="fl">analyze</span>     Re-run the analysis over a saved session
+  <span class="fl">export</span>      Export a saved session's data (writes a new ZIP, or prints to stdout)
+  <span class="fl">report</span>      Regenerate the report of a saved session (writes a new ZIP, or prints to stdout)
+  <span class="fl">help</span>        Print this message or the help of the given subcommand(s)
 
 <span class="g2">Options:</span>
   <span class="fl">-h, --help</span>     Print help (see more with '--help')
   <span class="fl">-V, --version</span>  Print version
 
 <span class="g2">Target:</span>
-      <span class="fl">--domain &lt;DOMAIN&gt;</span>                    Target AD domain (e.g. MILLENNIUM.CORP)
-      <span class="fl">--dc &lt;DC&gt;</span>                            Domain Controller hostname (also the name checked against the TLS
-                                           certificate)
-      <span class="fl">--dc-ip &lt;DC_IP&gt;</span>                      Domain Controller IP address
-      <span class="fl">--forest &lt;FOREST&gt;</span>                    Target forest
-      <span class="fl">--username &lt;USERNAME&gt;</span>                Authentication username (e.g. operator@MILLENNIUM.CORP)
+      <span class="fl">--domain &lt;DOMAIN&gt;</span>          Target AD domain (e.g. MILLENNIUM.CORP)
+      <span class="fl">--dc &lt;DC&gt;</span>                  Domain Controller hostname (also the name checked against the TLS
+                                 certificate)
+      <span class="fl">--dc-ip &lt;DC_IP&gt;</span>            Domain Controller IP address
+      <span class="fl">--forest &lt;FOREST&gt;</span>          Target forest
+      <span class="fl">--nameserver &lt;NAMESERVER&gt;</span>  DNS server address (overrides system resolver)
+      <span class="fl">--profile &lt;PROFILE&gt;</span>        Use a saved target profile
+
+<span class="g2">Authentication:</span>
+  <span class="fl">-u, --username &lt;USERNAME&gt;</span>                Authentication username (e.g. operator@MILLENNIUM.CORP)
       <span class="fl">--password &lt;PASSWORD&gt;</span>                Authentication password (use sparingly; prefer --password-prompt)
       <span class="fl">--password-prompt</span>                    Prompt for password interactively (recommended)
       <span class="fl">--password-env &lt;VAR&gt;</span>                 Read password from the named environment variable
       <span class="fl">--credential-file &lt;CREDENTIAL_FILE&gt;</span>  Path to a protected credential file
-      <span class="fl">--nameserver &lt;NAMESERVER&gt;</span>            DNS server address (overrides system resolver)
-      <span class="fl">--port &lt;PORT&gt;</span>                        Override service port where supported
+      <span class="fl">--no-pass</span>                            Bind anonymously instead of using credentials
+      <span class="fl">--auth &lt;AUTH&gt;</span>                        Authentication method (the one implemented is a simple bind)
 
-<span class="g2">Authentication:</span>
-      <span class="fl">--auth &lt;AUTH&gt;</span>      Authentication method
-      <span class="fl">--use-kerberos</span>     Kerberos authentication (not implemented; rejected with an explanation)
-      <span class="fl">--use-ldap</span>         Accept a plaintext LDAP connection (StartTLS is tried first; a password is never
-                         sent in plaintext unless this is set)
+<span class="g2">Transport:</span>
       <span class="fl">--use-ldaps</span>        Use LDAPS on port 636
-      <span class="fl">--use-ntlm</span>         NTLM authentication (not implemented; rejected with an explanation)
-      <span class="fl">--ccache &lt;CCACHE&gt;</span>  Kerberos credential cache path
-      <span class="fl">--keytab &lt;KEYTAB&gt;</span>  Kerberos keytab path
-      <span class="fl">--no-pass</span>          Bind anonymously instead of using credentials
-      <span class="fl">--tls-verify</span>       Verify the TLS certificate (the default; kept for compatibility)
-      <span class="fl">--tls-no-verify</span>    Disable TLS certificate verification (insecure)
+      <span class="fl">--use-ldap</span>         Accept a plaintext LDAP connection (a password is never sent in plaintext unless
+                         this is set)
+      <span class="fl">--port &lt;PORT&gt;</span>      Use this port; without it the transport is detected: LDAPS 636, global catalog over
+                         TLS 3269, StartTLS 389, global catalog 3268
       <span class="fl">--tls-ca &lt;TLS_CA&gt;</span>  Custom CA certificate path
+      <span class="fl">--tls-no-verify</span>    Disable TLS certificate verification (insecure)
 
 <span class="g2">Collection:</span>
-      <span class="fl">--all</span>           Run every implemented assessment module (never rpc or shares)
+      <span class="fl">--all</span>           Run every implemented assessment module (never rpc or shares); implies --full-session
       <span class="fl">--discovery</span>     Domain and infrastructure discovery
       <span class="fl">--dns</span>           DNS assessment
       <span class="fl">--ldap</span>          LDAP enumeration
       <span class="fl">--kerberos</span>      Kerberos configuration analysis
       <span class="fl">--adcs</span>          AD CS assessment
       <span class="fl">--smb</span>           SMB/RPC port reachability on in-scope hosts (TCP connect only)
-      <span class="fl">--rpc</span>           RPC enumeration (not implemented; reported as such)
       <span class="fl">--trusts</span>        Trust analysis
       <span class="fl">--acl</span>           ACL and permission analysis
       <span class="fl">--gpo</span>           Group Policy analysis
@@ -547,50 +567,45 @@ inad doctor <span class="kw">--domain</span> example.local <span class="kw">--dc
       <span class="fl">--groups</span>        Group inventory
       <span class="fl">--computers</span>     Computer inventory
       <span class="fl">--spns</span>          SPN inventory
-      <span class="fl">--shares</span>        Share inventory (not implemented; reported as such)
       <span class="fl">--ous</span>           Organizational Unit inventory
       <span class="fl">--containers</span>    Container inventory
       <span class="fl">--analyze</span>       Analyze collected data
       <span class="fl">--attack-paths</span>  Build potential attack paths
 
+<span class="g2">BloodHound:</span>
+      <span class="fl">--bloodhound</span>  BloodHound CE output (the default): collect what its files need and write a ZIP that CE
+                    ingests as it is
+
+<span class="g2">Output:</span>
+      <span class="fl">--output &lt;OUTPUT&gt;</span>      Directory the ZIP is written to (default: current directory)
+      <span class="fl">--full-session</span>         Write the full session ZIP (collected data, reports, logs, manifest) instead of
+                             the ingest-ready BloodHound ZIP. Implied by --all, --export, --format csv|txt,
+                             --kerberos, --adcs, --acl, --spns, --analyze, --attack-paths, --discovery,
+                             --dns and --smb
+      <span class="fl">--format &lt;FORMAT&gt;</span>      Extra report inside the session ZIP (--full-session): txt or csv;
+                             report.json/.md/.html are always written [possible values: json, csv, txt, html,
+                             markdown, zip]
+      <span class="fl">--export</span>               Also write the collected data as CSV files (implies --full-session)
+      <span class="fl">--zip-name &lt;ZIP_NAME&gt;</span>  Name of the ZIP (default inAD-BloodHound-DOMAIN-id.zip, or
+                             INAD-Session-DOMAIN-id.zip with --full-session)
+      <span class="fl">--no-color</span>             Disable terminal colors
+      <span class="fl">--session &lt;SESSION&gt;</span>    Re-open an existing session (session id or ZIP path) instead of collecting
+  <span class="fl">-v, --verbose</span>              Verbose output
+      <span class="fl">--debug</span>                Debug logging
+  <span class="fl">-q, --quiet</span>                Minimal terminal output
+
 <span class="g2">Performance:</span>
-      <span class="fl">--threads &lt;THREADS&gt;</span>      Accepted for compatibility; collection uses a single LDAP session [default:
-                               8]
       <span class="fl">--timeout &lt;TIMEOUT&gt;</span>      Connect and query timeout in seconds [default: 10]
       <span class="fl">--retries &lt;RETRIES&gt;</span>      Additional connection attempts per TCP connect [default: 2]
       <span class="fl">--page-size &lt;PAGE_SIZE&gt;</span>  LDAP paging size (100-1000) [default: 1000]
       <span class="fl">--delay &lt;DELAY&gt;</span>          Delay in milliseconds before each module
-      <span class="fl">--no-parallel</span>            Accepted for compatibility; collection is sequential
-  <span class="fl">-v, --verbose</span>                Verbose output
-      <span class="fl">--debug</span>                  Debug logging
-  <span class="fl">-q, --quiet</span>                  Minimal terminal output
-
-<span class="g2">Output:</span>
-      <span class="fl">--output &lt;OUTPUT&gt;</span>      Directory the session ZIP is written to (default: current directory)
-      <span class="fl">--format &lt;FORMAT&gt;</span>      Extra report format inside the ZIP: txt, csv or zip (report.json/.md/.html are
-                             always written). `json` adds nothing to the ZIP but makes session, doctor and
-                             --dry-run print JSON instead of text [possible values: json, csv, txt, html,
-                             markdown, zip]
-      <span class="fl">--export</span>               Also export the collected data as CSV files
-      <span class="fl">--report</span>               Accepted for compatibility; reports are always generated
-      <span class="fl">--no-color</span>             Disable terminal colors
-      <span class="fl">--save-session</span>         Accepted for compatibility; the session is always saved as a ZIP
-      <span class="fl">--session &lt;SESSION&gt;</span>    Re-open an existing session (session id or ZIP path) instead of collecting
-      <span class="fl">--bloodhound</span>           Export BloodHound CE compatible data into the archive
-      <span class="fl">--zip</span>                  Accepted for compatibility: output is always one ZIP archive
-      <span class="fl">--zip-name &lt;ZIP_NAME&gt;</span>  Archive file name (default INAD-Session-DOMAIN-id.zip)
-      <span class="fl">--zip-include-raw</span>      Accepted for compatibility: the collected data is always included
 
 <span class="g2">Safety:</span>
       <span class="fl">--scope &lt;SCOPE&gt;</span>             Scope configuration file
       <span class="fl">--allowlist &lt;ALLOWLIST&gt;...</span>  Explicit target allowlist
       <span class="fl">--exclude &lt;EXCLUDE&gt;...</span>      Exclude specified targets
-      <span class="fl">--dry-run</span>                   Preview planned operations without executing them
-      <span class="fl">--read-only</span>                 Read-only assessment mode (default)
       <span class="fl">--no-auto-scope</span>             Never use discovered hosts: only --dc / --dc-ip are contacted
-
-<span class="g2">Profiles:</span>
-      <span class="fl">--profile &lt;PROFILE&gt;</span>  Use a saved target profile</code></pre>
+      <span class="fl">--dry-run</span>                   Preview planned operations without executing them</code></pre>
       </div>
     </section>
 
@@ -598,63 +613,61 @@ inad doctor <span class="kw">--domain</span> example.local <span class="kw">--dc
       <dl class="flags">
         <dt>--domain &lt;DOMAIN&gt;</dt><dd>Target AD domain (<code>example.local</code>). inAD derives the LDAP base DN from it and drives SRV discovery. Required for LDAP and discovery runs.</dd>
         <dt>--dc &lt;DC&gt;</dt><dd>DC hostname (<code>dc01.example.local</code>) — also the name checked against the server's TLS certificate, so supply it with LDAPS/StartTLS.</dd>
-        <dt>--dc-ip &lt;DC_IP&gt;</dt><dd>DC IP address (<code>10.20.30.40</code>); use when DNS can't resolve the hostname or to pin one host.</dd>
+        <dt>--dc-ip &lt;DC_IP&gt;</dt><dd>DC IP address (<code>10.20.30.40</code>); use when DNS can't resolve the hostname or to pin one host. With only an IP, pass <code>--dc</code> too (or <code>--tls-no-verify</code>) so the certificate name matches.</dd>
         <dt>--forest &lt;FOREST&gt;</dt><dd>Target forest, for multi-domain / cross-forest context.</dd>
         <dt>--nameserver &lt;NAMESERVER&gt;</dt><dd>DNS server to query, overriding the system resolver. Point at the DC for internal name resolution.</dd>
-        <dt>--port &lt;PORT&gt;</dt><dd>Override the service port where supported.</dd>
+        <dt>--profile &lt;PROFILE&gt;</dt><dd>Apply a saved target profile (see <a href="#profiles">Profiles</a>).</dd>
       </dl>
     </section>
 
     <section id="auth"><h2><svg class="h2ic" viewBox="0 0 24 24" fill="none"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg>Authentication</h2>
-      <p>inAD authenticates with an LDAP simple bind. StartTLS is attempted first; a password is never sent in cleartext unless <code>--use-ldap</code> is set.</p>
+      <p>inAD authenticates with an LDAP simple bind. A password is never sent in cleartext unless <code>--use-ldap</code> is set.</p>
       <h3 id="auth-creds">Credential sources</h3>
       <dl class="flags">
-        <dt>--username &lt;USERNAME&gt;</dt><dd>Bind account (<code>operator@example.local</code>); UPN and <code>DOMAIN\user</code> accepted.</dd>
+        <dt>-u, --username &lt;USERNAME&gt;</dt><dd>Bind account (<code>operator@example.local</code>); UPN, <code>DOMAIN\user</code>, bare name or DN accepted.</dd>
         <dt>--password-prompt <span class="def">recommended</span></dt><dd>Prompt interactively so the password never hits the command line or history.</dd>
         <dt>--password-env &lt;VAR&gt;</dt><dd>Read the password from a named environment variable.</dd>
         <dt>--password &lt;PASSWORD&gt;</dt><dd>Inline password — discouraged (visible in history / process list).</dd>
-        <dt>--credential-file &lt;FILE&gt;</dt><dd>Read credentials from a protected file; permissive files are rejected.</dd>
+        <dt>--credential-file &lt;FILE&gt;</dt><dd>Read credentials from a protected file (mode <code>0600</code>); permissive files are rejected.</dd>
         <dt>--no-pass</dt><dd>Bind anonymously — reads the rootDSE but usually not domain data.</dd>
+        <dt>--auth &lt;AUTH&gt;</dt><dd>Select the authentication method explicitly. The only implemented method is a simple bind.</dd>
       </dl>
-      <h3 id="auth-method">Method &amp; transport</h3>
+      <div class="hint info"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><div>Kerberos and NTLM binds are not implemented and are refused with an explanation, including when they come from a profile or credential file.</div></div>
+    </section>
+
+    <section id="transport"><h2><svg class="h2ic" viewBox="0 0 24 24" fill="none"><path d="M4 12h16"/><path d="M4 12l4-4M4 12l4 4M20 12l-4-4M20 12l-4 4"/></svg>Transport</h2>
+      <p>Without a forcing flag, inAD probes all candidate ports at once and tries them in order until one binds: <b>LDAPS 636 → global catalog over TLS 3269 → StartTLS 389 → global catalog 3268</b>. The plaintext global catalog (3268) is never used when a password would be sent. A server that answered the bind ends detection — a wrong password is sent once, never to a second port.</p>
       <dl class="flags">
-        <dt>--auth &lt;AUTH&gt;</dt><dd>Select the authentication method explicitly.</dd>
-        <dt>--use-ldaps</dt><dd>LDAP over TLS on port 636.</dd>
-        <dt>--use-ldap</dt><dd>Accept a plaintext LDAP connection (StartTLS still tried first). Lab use only.</dd>
-        <dt>--use-kerberos <span class="def">not implemented</span></dt><dd>Rejected with an explanation.</dd>
-        <dt>--use-ntlm <span class="def">not implemented</span></dt><dd>Rejected with an explanation.</dd>
-        <dt>--ccache / --keytab</dt><dd>Kerberos credential-cache and keytab paths (forward compatibility).</dd>
-      </dl>
-      <h3 id="auth-tls">TLS</h3>
-      <dl class="flags">
-        <dt>--tls-verify <span class="def">default</span></dt><dd>Verify the certificate against the system trust store.</dd>
-        <dt>--tls-no-verify <span class="def">insecure</span></dt><dd>Disable verification. Lab only.</dd>
+        <dt>--use-ldaps</dt><dd>Force LDAP over TLS on port 636.</dd>
+        <dt>--use-ldap</dt><dd>Accept a plaintext LDAP connection; the password travels unencrypted. Lab use only — never chosen automatically.</dd>
+        <dt>--port &lt;PORT&gt;</dt><dd>Force a single port (e.g. <code>3268</code> or <code>3269</code>) instead of auto-detection.</dd>
         <dt>--tls-ca &lt;TLS_CA&gt;</dt><dd>Trust a custom CA — e.g. an internal enterprise CA.</dd>
+        <dt>--tls-no-verify <span class="def">insecure</span></dt><dd>Disable certificate verification; the session records that it was used. Lab only.</dd>
       </dl>
+      <div class="hint warn"><svg viewBox="0 0 24 24"><path d="M10.3 3.9l-8 14A2 2 0 004 21h16a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg><div>If the controller refuses the simple bind on policy grounds — LDAP signing required, or channel binding — the run stops with the server's reason and a hint.</div></div>
     </section>
 
     <section id="collection"><h2><svg class="h2ic" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg>Collection modules</h2>
-      <p>Select one or more modules, or use <code>--all</code> (which runs every implemented module, never <code>rpc</code> or <code>shares</code>).</p>
+      <p>Select one or more modules, or use <code>--all</code> (which runs every implemented module — never <code>rpc</code> or <code>shares</code> — and implies <code>--full-session</code>). A plain run with no module flag collects exactly what the BloodHound files need.</p>
       <h3 id="collection-flags">Module flags</h3>
       <dl class="flags">
-        <dt>--all</dt><dd>Every implemented module (excludes <code>rpc</code>, <code>shares</code>).</dd>
+        <dt>--all</dt><dd>Every implemented module; implies <code>--full-session</code>.</dd>
         <dt>--discovery</dt><dd>Domain &amp; infrastructure discovery — controllers, naming contexts, functional levels.</dd>
         <dt>--dns</dt><dd>DNS assessment, including SRV enumeration and resolver behaviour.</dd>
         <dt>--ldap</dt><dd>Core LDAP enumeration of the directory.</dd>
         <dt>--kerberos</dt><dd>AS-REP roastable accounts, weak/DES encryption, delegation (unconstrained/constrained/RBCD), gMSA readers.</dd>
         <dt>--adcs</dt><dd>AD Certificate Services — enrollment services and certificate-template ESC patterns.</dd>
         <dt>--smb</dt><dd>SMB/RPC port reachability — TCP connect only, no protocol exchange.</dd>
-        <dt>--rpc <span class="def">not implemented</span></dt><dd>RPC enumeration; reported as such.</dd>
         <dt>--trusts</dt><dd>Trust direction, transitivity, SID-filtering and TGT-delegation posture.</dd>
         <dt>--acl</dt><dd>Ownership, DACL protection and dangerous rights (GenericAll/Write, WriteDacl/Owner, DCSync, ForceChangePassword, AddMember, key-credential, LAPS read).</dd>
         <dt>--gpo</dt><dd>Group Policy status, links and control relationships.</dd>
         <dt>--users / --groups / --computers</dt><dd>Object inventories with flags, delegation and DC/RODC state.</dd>
         <dt>--spns</dt><dd>SPN inventory, de-duplicated by source — basis for Kerberoasting.</dd>
-        <dt>--shares <span class="def">not implemented</span></dt><dd>Share inventory; reported as such.</dd>
         <dt>--ous / --containers</dt><dd>OU and container inventories, including GP-link parsing.</dd>
         <dt>--analyze</dt><dd>Run the analysis pass (findings, severities, confidence).</dd>
         <dt>--attack-paths</dt><dd>Build attack paths from membership, control and delegation edges.</dd>
       </dl>
+      <div class="hint info"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><div><code>--rpc</code> and <code>--shares</code> are not implemented and are hidden from <code>--help</code>; if passed they are recorded as <code>not-implemented</code>, never faked.</div></div>
       <h3 id="collection-matrix">Status matrix</h3>
       <table>
         <tr><th>Flag</th><th>Area</th><th>Status</th></tr>
@@ -667,35 +680,38 @@ inad doctor <span class="kw">--domain</span> example.local <span class="kw">--dc
       </table>
     </section>
 
-    <section id="perf"><h2><svg class="h2ic" viewBox="0 0 24 24" fill="none"><path d="M12 20a8 8 0 100-16 8 8 0 000 16z"/><path d="M12 12l3-3M12 8v0"/></svg>Performance &amp; logging</h2>
+    <section id="bloodhound-opt"><h2><svg class="h2ic" viewBox="0 0 24 24" fill="none"><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M7 7l4 9M17 7l-4 9"/></svg>BloodHound output</h2>
       <dl class="flags">
-        <dt>--threads &lt;N&gt; <span class="def">[8] · no-op</span></dt><dd>Accepted for compatibility; collection uses one LDAP session.</dd>
-        <dt>--timeout &lt;S&gt; <span class="def">[10]</span></dt><dd>Connect &amp; query timeout, seconds.</dd>
-        <dt>--retries &lt;N&gt; <span class="def">[2]</span></dt><dd>Extra attempts per TCP connect.</dd>
-        <dt>--page-size &lt;N&gt; <span class="def">[1000]</span></dt><dd>LDAP paging size (100–1000).</dd>
-        <dt>--delay &lt;MS&gt;</dt><dd>Delay before each module — a simple OPSEC throttle.</dd>
-        <dt>--no-parallel <span class="def">no-op</span></dt><dd>Accepted for compatibility; collection is already sequential.</dd>
-        <dt>-v/--verbose · --debug · -q/--quiet</dt><dd>More detail, debug logging, or minimal output.</dd>
+        <dt>--bloodhound <span class="def">default</span></dt><dd>BloodHound CE output (the default behaviour): collect what the nine CE files need and write a ZIP that CE's File Ingest reads as-is. The flag is the explicit shortcut; see the <a href="#bloodhound">BloodHound export</a> guide and the <code>inad bloodhound</code> subcommand.</dd>
       </dl>
     </section>
 
     <section id="output"><h2><svg class="h2ic" viewBox="0 0 24 24" fill="none"><path d="M4 4h16v12H4z"/><path d="M4 20h16M9 8l3 3 3-3M12 11V5"/></svg>Output &amp; reporting</h2>
       <dl class="flags">
-        <dt>--output &lt;DIR&gt;</dt><dd>Directory for the session ZIP (default: cwd).</dd>
-        <dt>--format &lt;FMT&gt; <span class="def">json, csv, txt, html, markdown, zip</span></dt><dd>Extra format inside the ZIP (<code>txt</code>/<code>csv</code>/<code>zip</code>). <code>report.json/.md/.html</code> are always written; <code>json</code> makes session/doctor/<code>--dry-run</code> print JSON.</dd>
-        <dt>--export</dt><dd>Also export collected data as separate CSV files.</dd>
-        <dt>--bloodhound</dt><dd>Add BloodHound CE-compatible data to the archive.</dd>
+        <dt>--output &lt;DIR&gt;</dt><dd>Directory for the ZIP (default: cwd).</dd>
+        <dt>--full-session</dt><dd>Write the full session ZIP (collected data, reports, logs, manifest) instead of the ingest-ready BloodHound ZIP. Implied by <code>--all</code>, <code>--export</code>, <code>--format csv|txt</code>, <code>--kerberos</code>, <code>--adcs</code>, <code>--acl</code>, <code>--spns</code>, <code>--analyze</code>, <code>--attack-paths</code>, <code>--discovery</code>, <code>--dns</code> and <code>--smb</code>.</dd>
+        <dt>--format &lt;FMT&gt; <span class="def">txt, csv</span></dt><dd>Extra report inside the session ZIP (<code>--full-session</code>). <code>report.json/.md/.html</code> are always written; <code>json</code> makes session/doctor/<code>--dry-run</code> print JSON.</dd>
+        <dt>--export</dt><dd>Also write the collected data as CSV files (implies <code>--full-session</code>).</dd>
+        <dt>--zip-name &lt;NAME&gt;</dt><dd>Archive filename (default <code>inAD-BloodHound-DOMAIN-id.zip</code>, or <code>INAD-Session-DOMAIN-id.zip</code> with <code>--full-session</code>).</dd>
         <dt>--session &lt;SESSION&gt;</dt><dd>Re-open an existing session (id or ZIP path) instead of collecting.</dd>
-        <dt>--zip-name &lt;NAME&gt;</dt><dd>Archive filename (default <code>INAD-Session-DOMAIN-id.zip</code>).</dd>
         <dt>--no-color</dt><dd>Disable terminal colours.</dd>
-        <dt>--report / --save-session / --zip / --zip-include-raw <span class="def">no-op</span></dt><dd>Accepted for compatibility; reports, ZIP saving and raw inclusion always happen.</dd>
+        <dt>-v/--verbose · --debug · -q/--quiet</dt><dd>More detail, debug logging, or minimal output.</dd>
       </dl>
+    </section>
+
+    <section id="perf"><h2><svg class="h2ic" viewBox="0 0 24 24" fill="none"><path d="M12 20a8 8 0 100-16 8 8 0 000 16z"/><path d="M12 12l3-3M12 8v0"/></svg>Performance &amp; logging</h2>
+      <dl class="flags">
+        <dt>--timeout &lt;S&gt; <span class="def">[10]</span></dt><dd>Connect &amp; query timeout, seconds.</dd>
+        <dt>--retries &lt;N&gt; <span class="def">[2]</span></dt><dd>Extra attempts per TCP connect.</dd>
+        <dt>--page-size &lt;N&gt; <span class="def">[1000]</span></dt><dd>LDAP paging size (100–1000).</dd>
+        <dt>--delay &lt;MS&gt;</dt><dd>Delay before each module — a simple OPSEC throttle.</dd>
+      </dl>
+      <div class="hint info"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><div>Collection uses a single, sequential LDAP session. The old <code>--threads</code> / <code>--no-parallel</code> flags are no-ops and hidden from <code>--help</code>.</div></div>
     </section>
 
     <section id="safety"><h2><svg class="h2ic" viewBox="0 0 24 24" fill="none"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6z"/></svg>Safety &amp; scope</h2>
       <dl class="flags">
-        <dt>--read-only <span class="def">default</span></dt><dd>Read-only mode; no directory writes.</dd>
-        <dt>--dry-run</dt><dd>Preview planned modules and in-scope hosts without executing.</dd>
+        <dt>--dry-run</dt><dd>Preview planned modules, transport and in-scope hosts without executing.</dd>
         <dt>--scope &lt;FILE&gt;</dt><dd>Scope configuration file of permitted/excluded targets.</dd>
         <dt>--allowlist &lt;T&gt;...</dt><dd>Explicit permitted targets; anything else is refused.</dd>
         <dt>--exclude &lt;T&gt;...</dt><dd>Targets to exclude from contact.</dd>
@@ -731,7 +747,7 @@ inad profile list
 inad profile show example-local
 inad profile delete example-local
 
-inad <span class="kw">--profile</span> example-local --username operator@example.local --password-prompt --all</code></pre>
+inad <span class="kw">--profile</span> example-local -u operator@example.local --password-prompt</code></pre>
           <aside class="cb-notes"><div class="nh"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H8l-5 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>Notes</div>
             <ul><li><b>create / list / show / delete</b> manage saved profiles.</li>
             <li><b>--profile</b> runs with the saved target.</li>
@@ -744,54 +760,53 @@ inad <span class="kw">--profile</span> example-local --username operator@example
     <section id="usecases"><h2><svg class="h2ic" viewBox="0 0 24 24" fill="none"><path d="M12 3l9 4.5-9 4.5-9-4.5z"/><path d="M3 12l9 4.5 9-4.5M3 16.5L12 21l9-4.5"/></svg>Use cases by perspective</h2>
       <p>The same tool fits several roles. Each card below gives the angle, why it's run that way, and a ready command — adapt the values, or build your own in the <a href="#builder">command builder</a>.</p>
 
-      <div class="usecase"><div class="uc-top"><h3>External pentest — first-pass triage</h3><span class="who">red team</span></div>
-        <p>Land on the DC, pull everything once over LDAPS, stay pinned to the named host.</p>
+      <div class="usecase"><div class="uc-top"><h3>Assumed breach — BloodHound ingest ZIP</h3><span class="who">red team</span></div>
+        <p>A plain run: the transport is detected and you get one upload-ready CE ZIP, nothing to extract.</p>
         <div class="codeblock"><div class="cb-bar"><span class="cb-lang">bash</span><div class="cb-actions"><button class="cb-btn cb-copy"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy</button></div></div>
           <div class="cb-body"><pre><code>inad --domain example.local --dc dc01.example.local --dc-ip 10.20.30.40 \
-  --nameserver 10.20.30.40 --username operator@example.local --password-prompt \
-  --use-ldaps --no-auto-scope --all</code></pre></div></div>
+  --nameserver 10.20.30.40 -u operator@example.local --password-prompt</code></pre></div></div>
       </div>
 
-      <div class="usecase"><div class="uc-top"><h3>Assumed breach — full map for BloodHound</h3><span class="who">red team</span></div>
-        <p>Everything, plus BloodHound CE data and CSV for offline graphing and reporting.</p>
+      <div class="usecase"><div class="uc-top"><h3>Full map &amp; report</h3><span class="who">red team</span></div>
+        <p>Everything, plus the full session archive (reports, data, CSV) for offline work.</p>
         <div class="codeblock"><div class="cb-bar"><span class="cb-lang">bash</span><div class="cb-actions"><button class="cb-btn cb-copy"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy</button></div></div>
           <div class="cb-body"><pre><code>inad --domain example.local --dc dc01.example.local --dc-ip 10.20.30.40 \
-  --nameserver 10.20.30.40 --username operator@example.local --password-prompt \
-  --all --bloodhound --export</code></pre></div></div>
+  --nameserver 10.20.30.40 -u operator@example.local --password-prompt \
+  --all --export</code></pre></div></div>
       </div>
 
       <div class="usecase"><div class="uc-top"><h3>Quiet, targeted run</h3><span class="who">red team · OPSEC</span></div>
         <p>Only the privilege-relevant modules, throttled with a delay and a small page size.</p>
         <div class="codeblock"><div class="cb-bar"><span class="cb-lang">bash</span><div class="cb-actions"><button class="cb-btn cb-copy"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy</button></div></div>
           <div class="cb-body"><pre><code>inad --domain example.local --dc-ip 10.20.30.40 --nameserver 10.20.30.40 \
-  --username operator@example.local --password-prompt \
+  -u operator@example.local --password-prompt \
   --no-auto-scope --acl --spns --attack-paths --delay 1500 --page-size 300</code></pre></div></div>
       </div>
 
       <div class="usecase"><div class="uc-top"><h3>Read-only audit &amp; report</h3><span class="who">blue team</span></div>
-        <p>Full inventory with an HTML report and CSV export for the findings tracker.</p>
+        <p>Full inventory with the HTML report and CSV export for the findings tracker.</p>
         <div class="codeblock"><div class="cb-bar"><span class="cb-lang">bash</span><div class="cb-actions"><button class="cb-btn cb-copy"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy</button></div></div>
           <div class="cb-body"><pre><code>inad --domain example.local --dc dc01.example.local --dc-ip 10.20.30.40 \
-  --nameserver 10.20.30.40 --username operator@example.local --password-prompt \
-  --use-ldaps --all --format html --export</code></pre></div></div>
+  --nameserver 10.20.30.40 -u operator@example.local --password-prompt \
+  --use-ldaps --all --export</code></pre></div></div>
       </div>
 
       <div class="usecase"><div class="uc-top"><h3>Certificate services (ESC) review</h3><span class="who">specialist</span></div>
         <p>Scope to AD CS templates and run the analysis pass for ESC findings only.</p>
         <div class="codeblock"><div class="cb-bar"><span class="cb-lang">bash</span><div class="cb-actions"><button class="cb-btn cb-copy"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy</button></div></div>
           <div class="cb-body"><pre><code>inad --domain example.local --dc-ip 10.20.30.40 --nameserver 10.20.30.40 \
-  --username operator@example.local --password-prompt --adcs --analyze</code></pre></div></div>
+  -u operator@example.local --password-prompt --adcs --analyze</code></pre></div></div>
       </div>
 
       <div class="usecase"><div class="uc-top"><h3>Kerberos surface</h3><span class="who">specialist</span></div>
         <p>Roastable accounts, delegation and SPNs — the Kerberoast / AS-REP picture.</p>
         <div class="codeblock"><div class="cb-bar"><span class="cb-lang">bash</span><div class="cb-actions"><button class="cb-btn cb-copy"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy</button></div></div>
           <div class="cb-body"><pre><code>inad --domain example.local --dc-ip 10.20.30.40 --nameserver 10.20.30.40 \
-  --username operator@example.local --password-prompt --kerberos --spns --analyze</code></pre></div></div>
+  -u operator@example.local --password-prompt --kerberos --spns --analyze</code></pre></div></div>
       </div>
 
       <div class="usecase"><div class="uc-top"><h3>Drift monitoring</h3><span class="who">detection</span></div>
-        <p>Collect on a schedule, then diff the newest session against the previous one.</p>
+        <p>Collect on a schedule with <code>--full-session</code>, then diff the newest session against the previous one.</p>
         <div class="codeblock"><div class="cb-bar"><span class="cb-lang">bash</span><div class="cb-actions"><button class="cb-btn cb-copy"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy</button></div></div>
           <div class="cb-body"><pre><code>inad session list
 inad session compare &lt;old-id&gt; &lt;new-id&gt;</code></pre></div></div>
@@ -801,8 +816,8 @@ inad session compare &lt;old-id&gt; &lt;new-id&gt;</code></pre></div></div>
         <p>Probe anonymously first, then authenticate against a self-signed lab DC.</p>
         <div class="codeblock"><div class="cb-bar"><span class="cb-lang">bash</span><div class="cb-actions"><button class="cb-btn cb-copy"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy</button></div></div>
           <div class="cb-body"><pre><code>inad --dc-ip 10.20.30.40 --nameserver 10.20.30.40 --no-pass --discovery
-inad --domain example.local --dc-ip 10.20.30.40 --nameserver 10.20.30.40 \
-  --username operator@example.local --password-prompt --use-ldaps --tls-no-verify --all</code></pre></div></div>
+inad --domain example.local --dc dc01.example.local --dc-ip 10.20.30.40 \
+  --nameserver 10.20.30.40 -u operator@example.local --password-prompt --tls-no-verify</code></pre></div></div>
       </div>
     </section>
 
@@ -814,54 +829,56 @@ inad --domain example.local --dc-ip 10.20.30.40 --nameserver 10.20.30.40 \
         <div class="cb-body">
 <pre><code>inad session list
 inad session show &lt;session-id&gt;
+inad session validate &lt;id | file.zip&gt;
 inad session compare &lt;a&gt; &lt;b&gt;
 
+inad bloodhound <span class="kw">--from-session</span> &lt;id | INAD-Session-….zip&gt;
 inad <span class="kw">--session</span> &lt;id&gt; --analyze --attack-paths
-inad report  --session &lt;id&gt; --format html
-inad export  --session &lt;id&gt; --format csv</code></pre>
+inad report  <span class="kw">--input</span> file.zip --stdout --format markdown</code></pre>
           <aside class="cb-notes"><div class="nh"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H8l-5 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>Notes</div>
-            <ul><li><b>list</b> sessions, newest first.</li>
-            <li><b>show</b> details of one session.</li>
-            <li><b>compare</b> diff two sessions.</li>
-            <li>Re-analysis runs from the stored snapshot — no network traffic.</li></ul></aside>
+            <ul><li><b>list / show / validate / compare</b> inspect sessions.</li>
+            <li><b>bloodhound --from-session</b> rebuild the ingest ZIP, no network.</li>
+            <li>Re-analysis needs a <code>--full-session</code> archive.</li></ul></aside>
         </div>
       </div>
     </section>
 
     <section id="bloodhound"><h2><svg class="h2ic" viewBox="0 0 24 24" fill="none"><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M7 7l4 9M17 7l-4 9"/></svg>BloodHound export</h2>
-      <p>With <code>--bloodhound</code>, inAD emits BloodHound Community Edition-compatible JSON into the archive. Extract it and upload into BloodHound CE to graph membership, control and delegation edges.</p>
+      <p>BloodHound CE output is the <b>default</b>. A plain run writes an ingest-ready ZIP — the nine CE JSON files (format version 6) at the root, nothing to extract. Upload it directly via <b>BloodHound CE → Administration → File Ingest</b>. <code>inad bloodhound</code> does the same by name; <code>inad bloodhound --from-session &lt;id&gt;</code> rebuilds it from a saved session without contacting the controller.</p>
       <div class="codeblock">
         <div class="cb-bar"><span class="cb-lang">bash</span><div class="cb-actions">
           <button class="cb-btn cb-copy" title="Copy"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy</button></div></div>
         <div class="cb-body">
 <pre><code>inad --domain example.local --dc dc01.example.local --dc-ip 10.20.30.40 \
-  --nameserver 10.20.30.40 --username operator@example.local --password-prompt \
-  --all <span class="kw">--bloodhound</span></code></pre>
+  --nameserver 10.20.30.40 -u operator@example.local --password-prompt
+<span class="x"># → inAD-BloodHound-EXAMPLE_LOCAL-&lt;id&gt;.zip</span>
+
+inad bloodhound <span class="kw">--from-session</span> &lt;id | INAD-Session-….zip&gt;</code></pre>
         </div>
       </div>
+      <p>Verification details are in <a href="https://github.com/Inteleon404/inad/blob/main/docs/bloodhound-compatibility.md" target="_blank" rel="noopener"><code>docs/bloodhound-compatibility.md</code></a>.</p>
     </section>
 
     <section id="workflows"><h2><svg class="h2ic" viewBox="0 0 24 24" fill="none"><path d="M9 3L3 6v15l6-3 6 3 6-3V3l-6 3-6-3z"/><path d="M9 3v15M15 6v15"/></svg>Workflows</h2>
+      <h3 id="wf-ingest">BloodHound ingest (default)</h3>
+      <div class="codeblock">
+        <div class="cb-bar"><span class="cb-lang">bash</span><div class="cb-actions">
+          <button class="cb-btn cb-copy" title="Copy"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy</button></div></div>
+        <div class="cb-body">
+<pre><code>inad --domain example.local --dc dc01.example.local --dc-ip 10.20.30.40 \
+  --nameserver 10.20.30.40 -u operator@example.local --password-prompt
+<span class="x"># upload inAD-BloodHound-*.zip in BloodHound CE → Administration → File Ingest</span></code></pre>
+        </div>
+      </div>
       <h3 id="wf-full">Full assessment</h3>
       <div class="codeblock">
         <div class="cb-bar"><span class="cb-lang">bash</span><div class="cb-actions">
           <button class="cb-btn cb-copy" title="Copy"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy</button></div></div>
         <div class="cb-body">
 <pre><code>inad --domain example.local --dc dc01.example.local --dc-ip 10.20.30.40 \
-  --nameserver 10.20.30.40 --username operator@example.local --password-prompt \
-  --use-ldaps --no-auto-scope --all --bloodhound --export
-unzip INAD-Session-example.local-*.zip -d results &amp;&amp; xdg-open results/report.html</code></pre>
-        </div>
-      </div>
-      <h3 id="wf-opsec">Low-noise run</h3>
-      <div class="codeblock">
-        <div class="cb-bar"><span class="cb-lang">bash</span><div class="cb-actions">
-          <button class="cb-btn cb-copy" title="Copy"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>Copy</button></div></div>
-        <div class="cb-body">
-<pre><code>inad --domain example.local --dc-ip 10.20.30.40 --nameserver 10.20.30.40 \
-  --username operator@example.local --password-prompt \
-  --no-auto-scope --users --groups --acl --attack-paths \
-  --delay 1000 --page-size 500 --timeout 20</code></pre>
+  --nameserver 10.20.30.40 -u operator@example.local --password-prompt \
+  --use-ldaps --no-auto-scope --all --export
+unzip INAD-Session-EXAMPLE_LOCAL-*.zip -d results &amp;&amp; xdg-open results/reports/report.html</code></pre>
         </div>
       </div>
       <h3 id="wf-diff">Compare over time</h3>
@@ -878,11 +895,12 @@ inad session compare &lt;old-id&gt; &lt;new-id&gt;</code></pre>
     <section id="troubleshoot"><h2><svg class="h2ic" viewBox="0 0 24 24" fill="none"><path d="M14.7 6.3a4 4 0 00-5.4 5.4l-6 6a1.5 1.5 0 002 2l6-6a4 4 0 005.4-5.4l-2.3 2.3-2-2z"/></svg>Troubleshooting</h2>
       <table>
         <tr><th>Symptom</th><th>Cause &amp; resolution</th></tr>
-        <tr><td>All AD ports FAIL in <code>doctor</code></td><td>Target isn't a DC, or 389/636 are filtered. inAD needs a real controller.</td></tr>
+        <tr><td>Every LDAP candidate times out</td><td>No route to the DC's LDAP/GC ports — check the VPN/firewall, or that the host is a DC. The error names each port it tried.</td></tr>
         <tr><td>Domain won't resolve</td><td>Set <code>--nameserver</code> to the DC's IP; public DNS can't see internal names.</td></tr>
         <tr><td>TLS verification failed</td><td>Pass <code>--dc</code> (cert name) and, if needed, <code>--tls-ca</code>. Lab only: <code>--tls-no-verify</code>.</td></tr>
-        <tr><td><code>--domain is required</code></td><td>LDAP/discovery needs <code>--domain</code>; bare <code>--dc-ip</code> only suffices with <code>--smb</code>.</td></tr>
-        <tr><td>Kerberos/NTLM rejected</td><td>Expected — not implemented.</td></tr>
+        <tr><td>Bind refused (signing / channel binding)</td><td>The controller enforces LDAP signing or channel binding; the error states the server's reason.</td></tr>
+        <tr><td>Kerberos/NTLM rejected</td><td>Expected — not implemented; use a simple bind.</td></tr>
+        <tr><td><code>analyze/export/report</code> says it needs an archive</td><td>Those need a <code>--full-session</code> archive; a plain run only writes the ingest ZIP.</td></tr>
         <tr><td>Wrong version runs</td><td>A stale binary shadows the new one; fix PATH, check <code>type -a inad</code>.</td></tr>
       </table>
     </section>
@@ -890,43 +908,46 @@ inad session compare &lt;old-id&gt; &lt;new-id&gt;</code></pre>
     <section id="exit"><h2><svg class="h2ic" viewBox="0 0 24 24" fill="none"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4"/><path d="M16 17l5-5-5-5M21 12H9"/></svg>Exit codes</h2>
       <table>
         <tr><th>Code</th><th>Meaning</th></tr>
-        <tr><td><code>0</code></td><td>Success — completed without failure.</td></tr>
-        <tr><td>non-zero</td><td>Failure or partial result (e.g. a module couldn't run).</td></tr>
-        <tr><td><code>130</code></td><td>Interrupted (Ctrl-C); an archive is still written for what was collected.</td></tr>
+        <tr><td><code>0</code></td><td><b>completed</b> — every requested module succeeded.</td></tr>
+        <tr><td><code>2</code></td><td><b>partial</b> — the ZIP was written, but a module failed or is not implemented.</td></tr>
+        <tr><td><code>1</code></td><td><b>failed</b> — nothing collected, the package couldn't be written, an invalid request, or an out-of-scope target.</td></tr>
+        <tr><td><code>130</code></td><td><b>interrupted</b> — Ctrl+C; the ZIP holds what was collected before.</td></tr>
       </table>
     </section>
 
     <section id="limits"><h2><svg class="h2ic" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9"/><path d="M5 5l14 14"/></svg>Limitations</h2>
       <table>
         <tr><th>Area</th><th>Limitation</th></tr>
-        <tr><td>Target</td><td>Needs a reachable LDAP/LDAPS listener — a real DC. Member/standalone hosts can't be assessed.</td></tr>
-        <tr><td>Auth</td><td>Kerberos and NTLM are not implemented and are rejected.</td></tr>
+        <tr><td>Target</td><td>Needs a reachable LDAP/LDAPS or global-catalog listener — a real DC. Member/standalone hosts can't be assessed.</td></tr>
+        <tr><td>Auth</td><td>Kerberos and NTLM are not implemented and are rejected; simple bind only.</td></tr>
         <tr><td>Modules</td><td>RPC enumeration and share inventory are not implemented.</td></tr>
-        <tr><td>Invocation</td><td>LDAP/discovery requires <code>--domain</code>; bare <code>--dc-ip</code> only works with <code>--smb</code>.</td></tr>
+        <tr><td>Analysis outputs</td><td>Findings and attack paths live only in the full session archive (<code>--full-session</code>), not the ingest ZIP.</td></tr>
         <tr><td>Concurrency</td><td>Single, sequential LDAP session; <code>--threads</code>/<code>--no-parallel</code> are no-ops.</td></tr>
+        <tr><td>BloodHound upload</td><td>No live upload to the CE API yet; inAD writes the ingest ZIP for File Ingest.</td></tr>
       </table>
     </section>
 
     <section id="index"><h2><svg class="h2ic" viewBox="0 0 24 24" fill="none"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>Option index</h2>
       <table>
         <tr><th>Group</th><th>Options</th></tr>
-        <tr><td>Target</td><td><code>--domain --dc --dc-ip --forest --username --password --password-prompt --password-env --credential-file --nameserver --port</code></td></tr>
-        <tr><td>Authentication</td><td><code>--auth --use-kerberos --use-ldap --use-ldaps --use-ntlm --ccache --keytab --no-pass --tls-verify --tls-no-verify --tls-ca</code></td></tr>
-        <tr><td>Collection</td><td><code>--all --discovery --dns --ldap --kerberos --adcs --smb --rpc --trusts --acl --gpo --users --groups --computers --spns --shares --ous --containers --analyze --attack-paths</code></td></tr>
-        <tr><td>Performance</td><td><code>--threads --timeout --retries --page-size --delay --no-parallel -v/--verbose --debug -q/--quiet</code></td></tr>
-        <tr><td>Output</td><td><code>--output --format --export --report --no-color --save-session --session --bloodhound --zip --zip-name --zip-include-raw</code></td></tr>
-        <tr><td>Safety</td><td><code>--scope --allowlist --exclude --dry-run --read-only --no-auto-scope</code></td></tr>
-        <tr><td>Profiles</td><td><code>--profile</code></td></tr>
+        <tr><td>Target</td><td><code>--domain --dc --dc-ip --forest --nameserver --profile</code></td></tr>
+        <tr><td>Authentication</td><td><code>-u/--username --password --password-prompt --password-env --credential-file --no-pass --auth</code></td></tr>
+        <tr><td>Transport</td><td><code>--use-ldaps --use-ldap --port --tls-ca --tls-no-verify</code></td></tr>
+        <tr><td>Collection</td><td><code>--all --discovery --dns --ldap --kerberos --adcs --smb --trusts --acl --gpo --users --groups --computers --spns --ous --containers --analyze --attack-paths</code></td></tr>
+        <tr><td>BloodHound</td><td><code>--bloodhound</code></td></tr>
+        <tr><td>Output</td><td><code>--output --full-session --format --export --zip-name --no-color --session -v/--verbose --debug -q/--quiet</code></td></tr>
+        <tr><td>Performance</td><td><code>--timeout --retries --page-size --delay</code></td></tr>
+        <tr><td>Safety</td><td><code>--scope --allowlist --exclude --no-auto-scope --dry-run</code></td></tr>
       </table>
     </section>
 
     <div class="pager" id="pager"></div>
     <footer>
       <div class="frow">
-        <a href="https://github.com/inteleon404/inad" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.6 2 12.3c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.7.3-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.3 9.3 0 015 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .3.3.6.9.6 1.9v2.8c0 .3.2.6.7.5A10.3 10.3 0 0022 12.3C22 6.6 17.5 2 12 2z"/></svg>inteleon404/inad</a>
-        <a href="https://github.com/inteleon404/inad/issues" target="_blank" rel="noopener">Report an issue</a>
+        <a href="https://github.com/Inteleon404/inad" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.6 2 12.3c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.7.3-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.3 9.3 0 015 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .3.3.6.9.6 1.9v2.8c0 .3.2.6.7.5A10.3 10.3 0 0022 12.3C22 6.6 17.5 2 12 2z"/></svg>Inteleon404/inad</a>
+        <a href="https://github.com/Inteleon404/inad/issues" target="_blank" rel="noopener">Report an issue</a>
       </div>
-      <span class="wordmark"><span class="w1">in</span><span class="w2">AD</span></span> v0.1.0 — Active Directory Intelligence Framework · Read-only · Authorized use only.
+      <span class="wordmark"><span class="w1">in</span><span class="w2">AD</span></span> v0.1.1 — Active Directory Intelligence Framework · Read-only · Authorized use only.
     </footer>
   </main>
 
@@ -937,7 +958,6 @@ inad session compare &lt;old-id&gt; &lt;new-id&gt;</code></pre>
   const root=document.documentElement, tb=document.getElementById('themeBtn');
   tb.onclick=()=>root.setAttribute('data-theme', root.getAttribute('data-theme')==='light'?'dark':'light');
 
-  // code-block copy + notes
   document.querySelectorAll('.codeblock').forEach(cb=>{
     const code=cb.querySelector('pre code');
     const copy=cb.querySelector('.cb-copy');
@@ -1003,7 +1023,7 @@ inad session compare &lt;old-id&gt; &lt;new-id&gt;</code></pre>
     if(v('bdNs')) p.push('--nameserver',v('bdNs'));
     if(auth==='no-pass'){p.push('--no-pass');}
     else{
-      if(v('bdUser')) p.push('--username',v('bdUser'));
+      if(v('bdUser')) p.push('-u',v('bdUser'));
       if(auth==='prompt') p.push('--password-prompt');
       else if(auth==='env') p.push('--password-env', v('bdAuthVal')||'INAD_PW');
       else if(auth==='file') p.push('--credential-file', v('bdAuthVal')||'./creds.toml');
@@ -1014,11 +1034,11 @@ inad session compare &lt;old-id&gt; &lt;new-id&gt;</code></pre>
       if(ck('m_all')) p.push('--all');
       else{
         const mods=[...document.querySelectorAll('#bdMods input:checked')].map(c=>c.value).filter(x=>x!=='all');
-        if(!mods.length) note='Pick at least one module, or toggle “all”.';
         mods.forEach(m=>p.push('--'+m));
+        if(!mods.length) note='No module selected — a plain run writes the BloodHound ingest ZIP.';
       }
       if(ck('bdNoAuto')) p.push('--no-auto-scope');
-      if(ck('bdBh')) p.push('--bloodhound');
+      if(ck('bdFull')) p.push('--full-session');
       if(ck('bdExport')) p.push('--export');
       if(ck('bdDry')) p.push('--dry-run');
     }
